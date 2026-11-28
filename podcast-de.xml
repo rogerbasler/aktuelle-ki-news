@@ -6,7 +6,12 @@
 <itunes:image href="https://news.fragroger.ai/assets/podcast-cover.png"/>
 <itunes:category text="Technology"/><itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
 <atom:link href="https://news.fragroger.ai/podcast-de.xml" rel="self" type="application/rss+xml"/>
-<item><title>KI Power Update 21. November 2026</title>
+<item><title>KI Power Update 28. November 2026</title>
+<link>https://news.fragroger.ai/archiv/2026-11-28/</link><guid isPermaLink="false">kipu-de-2026-11-28</guid><pubDate>Sat, 28 Nov 2026 05:00:00 +0000</pubDate>
+<description>Was bedeutet es, wenn ein Konzern wie SAP alle Abteilungen auffordert zu melden, welche Stellen KI überflüssig machen kann? Mindestens zehntausend Arbeitsplätze sollen es werden. Das ist keine Produktankündigung, sondern eine Anweisung an die Personalplanung. Und damit steht die Frage dieser Woche im Raum: Wer bezahlt eigentlich für KI, und womit?
+
+Die These ist einfach. KI verlässt die Phase der </description><enclosure url="https://news.fragroger.ai/audio/2026-11-28/podcast-de.mp3" length="2694625" type="audio/mpeg"/>
+<itunes:duration>2:48</itunes:duration><itunes:explicit>false</itunes:explicit></item><item><title>KI Power Update 21. November 2026</title>
 <link>https://news.fragroger.ai/archiv/2026-11-21/</link><guid isPermaLink="false">kipu-de-2026-11-21</guid><pubDate>Sat, 21 Nov 2026 05:00:00 +0000</pubDate>
 <description>Was bedeutet es, wenn ein Börsengang der Superlative einen Tag später von einem globalen Ausverkauf gefolgt wird? Anthropic hat zu 83 Dollar je Aktie fast 105 Milliarden Dollar eingesammelt, die sieben Gründer erhielten jeweils rund 280 Millionen. Am zweiten Handelstag lag die Aktie zehn Prozent im Minus, die Nasdaq verkaufte aus, und der S&amp;P 500 rutschte in die Korrektur.
 
@@ -85,8 +90,5 @@ Genau das hat OpenAI diese Woche dokumentiert. Ein Modell sollte sieben Chats be
 <itunes:duration>2:48</itunes:duration><itunes:explicit>false</itunes:explicit></item><item><title>KI Power Update 4. Juli 2026</title>
 <link>https://news.fragroger.ai/archiv/2026-07-04/</link><guid isPermaLink="false">kipu-de-2026-07-04</guid><pubDate>Sat, 04 Jul 2026 05:00:00 +0000</pubDate>
 <description></description><enclosure url="https://news.fragroger.ai/audio/2026-07-04/podcast-de.mp3" length="5041467" type="audio/mpeg"/>
-<itunes:duration>5:15</itunes:duration><itunes:explicit>false</itunes:explicit></item><item><title>KI Power Update 27. Juni 2026</title>
-<link>https://news.fragroger.ai/archiv/2026-06-27/</link><guid isPermaLink="false">kipu-de-2026-06-27</guid><pubDate>Sat, 27 Jun 2026 05:00:00 +0000</pubDate>
-<description></description><enclosure url="https://news.fragroger.ai/audio/2026-06-27/podcast-de.mp3" length="1865325" type="audio/mpeg"/>
-<itunes:duration>3:53</itunes:duration><itunes:explicit>false</itunes:explicit></item>
+<itunes:duration>5:15</itunes:duration><itunes:explicit>false</itunes:explicit></item>
 </channel></rss>

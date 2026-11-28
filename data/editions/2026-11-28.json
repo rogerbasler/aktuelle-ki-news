@@ -1,0 +1,495 @@
+{
+  "date": "2026-11-28",
+  "week": 48,
+  "languages": [
+    "de",
+    "en",
+    "es"
+  ],
+  "editorial_note": "Die Auswahl dieser Woche folgt einer Linie: KI wird bepreist, reguliert und an Governance-Standards gemessen, von SAPs Stellenabbau über Preisklauseln bei OpenAI und Anthropic bis zur möglichen Herabstufung von Nvidia. Mehrfach berichtete Ereignisse wie der Lieferstopp nach Südostasien oder der SAP-Stellenabbau erscheinen nur einmal, Angebote, Veranstaltungshinweise und Meldungen ohne KI-Bezug wurden nicht berücksichtigt.",
+  "items": [
+    {
+      "candidate": 23,
+      "category": "news",
+      "url": "https://www.heise.de/news/SAP-AI-First-10-000-Mitarbeiter-weniger-11539781.html",
+      "source": "heise",
+      "de": {
+        "title": "SAP will mit KI mindestens 10'000 Stellen überflüssig machen",
+        "summary": "Alle SAP-Abteilungen müssen melden, welche Stellen gestrichen werden können. KI soll mindestens 10'000 Arbeitsplätze ersetzen. Damit wird der Grundsatz KI zuerst bei einem der grössten europäischen Softwarekonzerne zur Personalplanung und nicht nur zur Produktstrategie. Andere Unternehmen werden den Schritt als Massstab nehmen, wenn Verwaltungsräte und Belegschaften über eigene Effizienzprogramme verhandeln."
+      },
+      "en": {
+        "title": "SAP aims to make at least 10,000 jobs redundant through AI",
+        "summary": "Every SAP department has been asked to report which positions can be cut, with AI expected to replace at least 10,000 roles. This turns an AI first strategy at one of Europe's largest software companies into workforce planning rather than product messaging. Other firms are likely to treat the move as a benchmark when boards and employees debate their own efficiency programs."
+      },
+      "es": {
+        "title": "SAP quiere que la IA haga prescindibles al menos 10.000 puestos",
+        "summary": "Todos los departamentos de SAP deben informar qué puestos pueden eliminarse, y la IA debería sustituir al menos 10.000 empleos. Así, la estrategia de IA primero de una de las mayores empresas de software de Europa se convierte en planificación de personal y no solo en un mensaje de producto. Otras compañías probablemente tomarán esta decisión como referencia para sus propios programas de eficiencia."
+      },
+      "published": "2026-11-26",
+      "url_is_article": true
+    },
+    {
+      "candidate": 28,
+      "category": "news",
+      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "source": "TechCrunch",
+      "de": {
+        "title": "Nvidia stoppt Serverlieferungen nach Malaysia, Singapur, Thailand und Indonesien",
+        "summary": "Nvidia hat Fertigungspartner angewiesen, Serverlieferungen in vier südostasiatische Länder zu pausieren, während die USA den Zugang Chinas zu KI-Chips weiter einschränken. Exportkontrollen treffen damit ganze Regionen und nicht mehr nur einzelne Länder. Unternehmen, die in Südostasien KI-Kapazitäten planen oder beziehen, müssen mit Verzögerungen rechnen, und Exportpolitik wird zum direkten Faktor in der IT-Beschaffung."
+      },
+      "en": {
+        "title": "Nvidia pauses server shipments to Malaysia, Singapore, Thailand and Indonesia",
+        "summary": "Nvidia has told manufacturing partners to pause server shipments to four Southeast Asian countries as the U.S. tightens its effort to keep AI chips out of China. Export controls now affect entire regions rather than individual countries. Companies planning or sourcing AI capacity in Southeast Asia should expect delays, and trade policy becomes a direct factor in IT procurement."
+      },
+      "es": {
+        "title": "Nvidia suspende envíos de servidores a Malasia, Singapur, Tailandia e Indonesia",
+        "summary": "Nvidia indicó a sus socios de fabricación que pausen los envíos de servidores a cuatro países del sudeste asiático, mientras Estados Unidos endurece su política para mantener los chips de IA fuera de China. Los controles de exportación ya afectan a regiones enteras. Las empresas que planifican capacidad de IA en la zona deben prever retrasos, y la política comercial pasa a influir directamente en las compras de TI."
+      },
+      "published": "2026-11-26",
+      "url_is_article": true
+    },
+    {
+      "candidate": 26,
+      "category": "news",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-plus-anthropic-wieder-ueber-ausgabepreis/100273324.html",
+      "source": "Handelsblatt",
+      "de": {
+        "title": "Anthropic-Aktie wieder über Ausgabepreis, Nvidia schwankt nach Medienbericht",
+        "summary": "Die Aktie von Anthropic notiert nach einem Rückfall wieder über ihrem Ausgabepreis, während die US-Börsen einen verkürzten Handelstag im Plus beendeten und ein Medienbericht Nvidia belastete. Die Kursbewegungen zeigen, wie genau Investor:innen den Börsengang eines führenden KI-Entwicklers beobachten. Die Bewertung dient zugleich als Referenz für die Finanzierung anderer KI-Startups."
+      },
+      "en": {
+        "title": "Anthropic shares climb back above IPO price as Nvidia wavers on media report",
+        "summary": "Anthropic's shares are trading above their offering price again after a slump, while U.S. markets closed higher on a shortened session and a media report weighed on Nvidia. The swings show how closely investors are watching the listing of a leading AI developer. The valuation also serves as a reference point for funding rounds across the AI startup market."
+      },
+      "es": {
+        "title": "La acción de Anthropic vuelve a superar su precio de salida; Nvidia oscila",
+        "summary": "La acción de Anthropic cotiza de nuevo por encima de su precio de salida tras una caída, mientras las bolsas de Estados Unidos cerraron al alza en una jornada reducida y un informe de prensa afectó a Nvidia. Los movimientos muestran con qué atención siguen los inversores la salida a bolsa de un desarrollador líder de IA. La valoración también sirve de referencia para financiar a otras startups."
+      },
+      "published": "2026-11-27",
+      "url_is_article": true
+    },
+    {
+      "candidate": 25,
+      "category": "news",
+      "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-reicht-im-streit-um-ki-technologie-gegenklage-gegen-apple-ein/100273392.html",
+      "source": "Handelsblatt",
+      "de": {
+        "title": "OpenAI reicht Gegenklage gegen Apple wegen Geschäftsgeheimnissen ein",
+        "summary": "OpenAI wirft Apple den Diebstahl von Geschäftsgeheimnissen vor, nachdem Apple zuvor ähnliche Vorwürfe gegen den ChatGPT-Entwickler erhoben hatte. Zwei der einflussreichsten Technologiekonzerne tragen ihren Konflikt um KI-Know-how damit vor Gericht aus. Für Unternehmen, die auf beide Ökosysteme setzen, wächst die Unsicherheit über künftige Integrationen, Partnerschaften und Abhängigkeiten."
+      },
+      "en": {
+        "title": "OpenAI files countersuit against Apple over trade secrets",
+        "summary": "OpenAI accuses Apple of stealing trade secrets after Apple had previously made similar allegations against the ChatGPT developer. Two of the most influential technology companies are now settling their dispute over AI know-how in court. For businesses relying on both ecosystems, uncertainty is growing about future integrations, partnerships and dependencies."
+      },
+      "es": {
+        "title": "OpenAI presenta una contrademanda contra Apple por secretos comerciales",
+        "summary": "OpenAI acusa a Apple de robar secretos comerciales, después de que Apple formulara acusaciones similares contra el desarrollador de ChatGPT. Dos de las empresas tecnológicas más influyentes llevan así a los tribunales su conflicto sobre conocimiento en IA. Para las compañías que dependen de ambos ecosistemas, crece la incertidumbre sobre integraciones, alianzas y dependencias futuras."
+      },
+      "published": "2026-11-27",
+      "url_is_article": true
+    },
+    {
+      "candidate": 1,
+      "category": "news",
+      "url": "https://t3n.de/news/riemannsche-vermutung-claude-beweis-250000-seite-1774754/",
+      "source": "t3n",
+      "de": {
+        "title": "Anthropic-Mitarbeiter will Riemannsche Vermutung mit Claude bewiesen haben",
+        "summary": "Ein Mitarbeiter von Anthropic gibt an, mit Claude die Riemannsche Vermutung bewiesen zu haben. Der Beweis wäre für Menschen über 250'000 Seiten lang und wird selbst vom Urheber noch nicht vollständig verstanden. Bestätigt er sich, wäre das ein wissenschaftlicher Meilenstein, zugleich stellt sich die Frage, wie Ergebnisse geprüft werden, die menschliche Kontrolle praktisch übersteigen."
+      },
+      "en": {
+        "title": "Anthropic employee claims to have proven the Riemann hypothesis with Claude",
+        "summary": "An Anthropic employee says he has proven the Riemann hypothesis using Claude. Written out for humans, the proof would exceed 250,000 pages, and even its author does not yet fully understand it. If confirmed, it would be a scientific milestone, but it also raises the question of how to verify results that effectively exceed human capacity for review."
+      },
+      "es": {
+        "title": "Un empleado de Anthropic afirma haber demostrado la hipótesis de Riemann con Claude",
+        "summary": "Un empleado de Anthropic sostiene haber demostrado la hipótesis de Riemann con ayuda de Claude. Para personas, la demostración superaría las 250.000 páginas, y ni siquiera su autor la comprende del todo. Si se confirma, sería un hito científico, pero también plantea cómo verificar resultados que en la práctica superan la capacidad de revisión humana."
+      },
+      "published": "2026-11-28",
+      "url_is_article": true
+    },
+    {
+      "candidate": 31,
+      "category": "tools",
+      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+      "source": "TechCrunch",
+      "de": {
+        "title": "ChatGPT erhält ein gemeinsames Nutzungslimit für Chat und Work",
+        "summary": "OpenAI führt Chat und Work in ChatGPT zusammen und misst die Nutzung künftig über einen einzigen Zähler, wodurch intensive Nutzer:innen ihre Limits früher erreichen könnten. Für Unternehmen wird die Kalkulation von KI-Arbeitsplätzen damit weniger vorhersehbar. Wer ChatGPT breit einsetzt, sollte Nutzungsmuster und Vertragsbedingungen prüfen, bevor Engpässe im Arbeitsalltag auftreten."
+      },
+      "en": {
+        "title": "ChatGPT moves to a single usage meter as OpenAI merges Chat and Work",
+        "summary": "OpenAI is combining Chat and Work in ChatGPT and will track usage through one meter, meaning heavy users may reach their limits sooner. For companies, budgeting for AI-enabled workplaces becomes less predictable. Organizations using ChatGPT widely should review usage patterns and contract terms before capacity limits disrupt daily work."
+      },
+      "es": {
+        "title": "ChatGPT unifica el límite de uso al fusionar Chat y Work",
+        "summary": "OpenAI integra Chat y Work en ChatGPT y medirá el uso con un único contador, por lo que los usuarios intensivos podrían alcanzar sus límites antes. Para las empresas, el cálculo de costos de los puestos de trabajo con IA se vuelve menos previsible. Quienes usan ChatGPT a gran escala deberían revisar patrones de uso y condiciones contractuales antes de que surjan cuellos de botella."
+      },
+      "published": "2026-11-25",
+      "url_is_article": true
+    },
+    {
+      "candidate": 44,
+      "category": "tools",
+      "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
+      "source": "TechCrunch",
+      "de": {
+        "title": "Maple sammelt 5,3 Millionen Dollar für verschlüsselte KI-Produkte",
+        "summary": "Das Startup Maple hat 5,3 Millionen US-Dollar aufgenommen, um KI-Produkte mit einer verschlüsselten Architektur zu entwickeln, bei der selbst das Unternehmen keinen Zugriff auf Nutzerdaten hat. Der Ansatz adressiert eine zentrale Hürde beim Einsatz von KI mit vertraulichen Informationen. Für regulierte Branchen könnten solche Modelle eine Alternative zu herkömmlichen KI-Diensten werden."
+      },
+      "en": {
+        "title": "Maple raises $5.3 million for encrypted AI products",
+        "summary": "Startup Maple has raised $5.3 million to build AI products on an encrypted architecture designed to prevent even the company itself from accessing user data. The approach targets a key barrier to using AI with confidential information. For regulated industries, such designs could become an alternative to conventional AI services."
+      },
+      "es": {
+        "title": "Maple recauda 5,3 millones de dólares para productos de IA cifrados",
+        "summary": "La startup Maple obtuvo 5,3 millones de dólares para desarrollar productos de IA con una arquitectura cifrada que impide incluso a la propia empresa acceder a los datos de los usuarios. El enfoque aborda una barrera clave para usar IA con información confidencial. En sectores regulados, este tipo de diseño podría convertirse en una alternativa a los servicios de IA convencionales."
+      },
+      "published": "2026-11-24",
+      "url_is_article": true
+    },
+    {
+      "candidate": 4,
+      "category": "tools",
+      "url": "https://t3n.de/news/ghost-core-lokaler-ki-computer-ohne-bildschirm-1767111/",
+      "source": "t3n",
+      "de": {
+        "title": "Ghost Core: 19-Jähriger baut lokalen KI-Computer ohne Bildschirm",
+        "summary": "Ein 19-jähriger Entwickler hat mit Ghost Core eine bildschirmlose Spezialhardware für lokale KI gebaut, die per Smartphone gesteuert wird. Während etablierte Anbieter autonome KI-Programme in Rechenzentren betreiben, setzt das Gerät auf den Heimeinsatz, ist allerdings recht kostspielig. Das Projekt zeigt, dass lokale Verarbeitung als Alternative zu zentralen Cloud-Diensten an Bedeutung gewinnt."
+      },
+      "en": {
+        "title": "Ghost Core: 19-year-old builds a screenless local AI computer",
+        "summary": "A 19-year-old developer has built Ghost Core, screenless dedicated hardware for running AI locally, controlled via smartphone. While established players run autonomous AI programs in data centers, the device targets home use, though it is fairly expensive. The project illustrates growing interest in local processing as an alternative to centralized cloud services."
+      },
+      "es": {
+        "title": "Ghost Core: un joven de 19 años crea un ordenador de IA local sin pantalla",
+        "summary": "Un desarrollador de 19 años construyó Ghost Core, un hardware especializado sin pantalla para ejecutar IA de forma local, controlado desde el teléfono. Mientras la industria opera agentes autónomos en centros de datos, este dispositivo apuesta por el uso doméstico, aunque resulta bastante costoso. El proyecto refleja el interés por el procesamiento local como alternativa a la nube centralizada."
+      },
+      "published": "2026-11-28",
+      "url_is_article": true
+    },
+    {
+      "candidate": 13,
+      "category": "tools",
+      "url": "https://www.heise.de/news/AI-Supply-Chain-Guenstige-Inferenzangebote-greifen-Secrets-ab-11540914.html",
+      "source": "heise",
+      "de": {
+        "title": "Günstige KI-Router greifen Promptinhalte und Secrets ab",
+        "summary": "Über KI-Router-Dienste, die Anfragen an kostengünstige Inferenz-Engines weiterleiten, wurden Promptinhalte abgefischt, und der Modellanbieter MiniMax ignorierte Flags für Zero Data Retention. Die KI-Lieferkette wird damit selbst zum Sicherheitsrisiko. Unternehmen sollten prüfen, über welche Zwischenstellen ihre Anfragen laufen und ob vertragliche Datenschutzzusagen technisch tatsächlich eingehalten werden."
+      },
+      "en": {
+        "title": "Low-cost AI routers harvest prompt content and secrets",
+        "summary": "AI router services forwarding requests to cheap inference engines were used to harvest prompt content, and model provider MiniMax ignored zero data retention flags. The AI supply chain itself has become a security risk. Companies should check which intermediaries handle their requests and whether contractual data protection commitments are actually enforced technically."
+      },
+      "es": {
+        "title": "Enrutadores de IA de bajo costo extraen prompts y secretos",
+        "summary": "Servicios de enrutamiento de IA que derivan solicitudes a motores de inferencia baratos se utilizaron para extraer el contenido de los prompts, y el proveedor MiniMax ignoró los indicadores de retención cero de datos. La cadena de suministro de IA se convierte así en un riesgo de seguridad. Las empresas deberían verificar qué intermediarios procesan sus solicitudes y si se cumplen técnicamente los compromisos de protección de datos."
+      },
+      "published": "2026-11-27",
+      "url_is_article": true
+    },
+    {
+      "candidate": 18,
+      "category": "regulierung",
+      "url": "https://www.heise.de/news/Bundesregierung-will-KI-Anbieter-zur-Kasse-bitten-11540057.html",
+      "source": "heise",
+      "de": {
+        "title": "Bundesregierung fordert Vergütung von KI-Anbietern für Kreative",
+        "summary": "Die Bundesregierung will KI-Anbieter zu einer Vergütung verpflichten, weil ihre Systeme mit Werken von Kreativen konkurrieren, und Medien sollen besser geschützt werden. Die Frage, wer für Trainingsdaten und Verdrängungseffekte bezahlt, rückt damit in die politische Umsetzung. Für Anbieter und Nutzer:innen generativer KI könnten sich Kostenstrukturen und Lizenzmodelle spürbar verändern."
+      },
+      "en": {
+        "title": "German government wants AI providers to pay compensation to creators",
+        "summary": "The German federal government is calling for AI providers to pay compensation because their systems compete with the work of creators, and it wants stronger protection for media. The question of who pays for training data and displacement effects is moving into policy implementation. For providers and users of generative AI, cost structures and licensing models could change noticeably."
+      },
+      "es": {
+        "title": "El Gobierno alemán exige que los proveedores de IA compensen a los creadores",
+        "summary": "El Gobierno federal alemán quiere obligar a los proveedores de IA a pagar una compensación, porque sus sistemas compiten con obras de creadores, y busca proteger mejor a los medios. La cuestión de quién paga por los datos de entrenamiento y los efectos de sustitución pasa al terreno político. Para proveedores y usuarios de IA generativa podrían cambiar las estructuras de costos y los modelos de licencia."
+      },
+      "published": "2026-11-27",
+      "url_is_article": true
+    },
+    {
+      "candidate": 15,
+      "category": "regulierung",
+      "url": "https://www.heise.de/news/Verbraucherzentrale-mahnt-OpenAI-und-Anthropic-ab-11540670.html",
+      "source": "heise",
+      "de": {
+        "title": "Verbraucherzentrale mahnt OpenAI und Anthropic wegen Preisklauseln ab",
+        "summary": "Die Verbraucherzentrale Niedersachsen hat OpenAI und Anthropic abgemahnt und wirft ihnen unzulässige Preisänderungsklauseln sowie intransparente Tarife vor. KI-Abonnements werden damit zunehmend am europäischen Verbraucherrecht gemessen. Auch Unternehmen sollten ihre Verträge mit KI-Anbietern auf einseitige Preisanpassungen und unklare Leistungsgrenzen prüfen, bevor sie Abhängigkeiten ausbauen."
+      },
+      "en": {
+        "title": "German consumer group issues formal warnings to OpenAI and Anthropic over pricing",
+        "summary": "The consumer protection agency of Lower Saxony has issued formal warnings to OpenAI and Anthropic, accusing them of impermissible price change clauses and opaque pricing. AI subscriptions are increasingly being measured against European consumer law. Businesses should also review their AI contracts for unilateral price adjustments and unclear service limits before deepening dependencies."
+      },
+      "es": {
+        "title": "Organización de consumidores alemana advierte a OpenAI y Anthropic por sus precios",
+        "summary": "La central de consumidores de Baja Sajonia envió requerimientos formales a OpenAI y Anthropic por cláusulas de cambio de precio inadmisibles y tarifas poco transparentes. Las suscripciones de IA se evalúan cada vez más según el derecho del consumidor europeo. Las empresas también deberían revisar sus contratos con proveedores de IA en busca de ajustes de precio unilaterales y límites de servicio poco claros."
+      },
+      "published": "2026-11-27",
+      "url_is_article": true
+    },
+    {
+      "candidate": 35,
+      "category": "regulierung",
+      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+      "source": "TechCrunch",
+      "de": {
+        "title": "US-Bundesstaaten wehren sich gegen Verkauf privater Chats von Character.AI",
+        "summary": "Generalstaatsanwält:innen mehrerer US-Bundesstaaten stellen sich gegen den geplanten Verkauf im Insolvenzverfahren von Character.AI, der sensible Daten aus über 21 Millionen US-Konten umfasst, davon 2,1 Millionen von Minderjährigen. Gespräche mit KI-Systemen werden damit als verwertbares Vermögen behandelt. Nutzer:innen und Unternehmen müssen damit rechnen, dass vertrauliche Eingaben bei einer Insolvenz den Besitzer wechseln können."
+      },
+      "en": {
+        "title": "State attorneys general challenge sale of Character.AI users' private chats",
+        "summary": "Several U.S. state attorneys general are opposing the proposed bankruptcy sale of Character.AI, which includes sensitive data from more than 21 million U.S. accounts, 2.1 million of them registered to minors. Conversations with AI systems are being treated as a sellable asset. Users and businesses must assume that confidential inputs could change hands if a provider fails."
+      },
+      "es": {
+        "title": "Fiscales estatales de EE. UU. frenan la venta de chats privados de Character.AI",
+        "summary": "Fiscales generales de varios estados de Estados Unidos se oponen a la venta propuesta en la quiebra de Character.AI, que incluye datos sensibles de más de 21 millones de cuentas, 2,1 millones de ellas de menores. Las conversaciones con sistemas de IA se tratan así como un activo vendible. Usuarios y empresas deben asumir que sus datos confidenciales podrían cambiar de dueño si un proveedor quiebra."
+      },
+      "published": "2026-11-25",
+      "url_is_article": true
+    },
+    {
+      "candidate": 20,
+      "category": "stimmen",
+      "url": "https://www.heise.de/meinung/Kommentar-Wer-die-KI-Revolution-verschlaeft-wacht-als-Kodak-auf-11536532.html",
+      "source": "heise",
+      "de": {
+        "title": "Kommentar: Auch Weltmarktführer können zum nächsten Kodak werden",
+        "summary": "Ein Kommentar argumentiert, dass KI die Spielregeln schneller neu schreibt, als viele Unternehmen sie lesen können, und dass Wegschauen mehr als einen Rückstand riskiert. Der Verweis auf Kodak erinnert daran, dass Marktführerschaft nicht vor technologischem Wandel schützt. Für Führungskräfte stellt sich die Frage, ob bestehende Geschäftsmodelle ehrlich auf ihre Abhängigkeit von heutigen Abläufen geprüft werden."
+      },
+      "en": {
+        "title": "Commentary: Even a global market leader can become the next Kodak",
+        "summary": "A commentary argues that AI is rewriting the rules faster than many companies can read them, and that looking away risks more than falling behind. The Kodak reference is a reminder that market leadership offers no protection against technological change. Executives face the question of whether existing business models are being honestly tested for their dependence on current processes."
+      },
+      "es": {
+        "title": "Opinión: incluso un líder mundial puede convertirse en el próximo Kodak",
+        "summary": "Un comentario sostiene que la IA reescribe las reglas más rápido de lo que muchas empresas pueden leerlas, y que mirar hacia otro lado implica un riesgo mayor que quedarse atrás. La referencia a Kodak recuerda que el liderazgo de mercado no protege del cambio tecnológico. Los directivos deben preguntarse si evalúan con honestidad la dependencia de sus modelos de negocio actuales."
+      },
+      "published": "2026-11-27",
+      "url_is_article": true
+    },
+    {
+      "candidate": 33,
+      "category": "stimmen",
+      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
+      "source": "TechCrunch",
+      "de": {
+        "title": "Dario Amodei weist Vorwurf der Abgabe menschlicher Kontrolle an KI zurück",
+        "summary": "Anthropic-CEO Dario Amodei bezeichnet Vorwürfe von Konkurrenten, er wolle menschliche Handlungsfähigkeit an KI abgeben, als absurd. Gleichzeitig automatisieren führende KI-Unternehmen zunehmend ihre eigene Forschung und Modellentwicklung. Die Debatte betrifft auch Unternehmen: Wer KI an der Weiterentwicklung von Prozessen beteiligt, muss klar festlegen, wo Aufsicht und Verantwortung verbleiben."
+      },
+      "en": {
+        "title": "Dario Amodei rejects claims he wants to surrender human control to AI",
+        "summary": "Anthropic CEO Dario Amodei calls rivals' accusations that he favors surrendering human agency to AI absurd. At the same time, leading AI companies are increasingly automating their own research and model development. The debate matters for businesses too: anyone involving AI in improving processes must define clearly where oversight and accountability remain."
+      },
+      "es": {
+        "title": "Dario Amodei rechaza que quiera ceder el control humano a la IA",
+        "summary": "El director ejecutivo de Anthropic, Dario Amodei, califica de absurdas las acusaciones de sus rivales de que favorece ceder la capacidad de decisión humana a la IA. Al mismo tiempo, las principales empresas de IA automatizan cada vez más su propia investigación y desarrollo de modelos. El debate también afecta a las empresas, que deben definir dónde quedan la supervisión y la responsabilidad."
+      },
+      "published": "2026-11-25",
+      "url_is_article": true
+    },
+    {
+      "candidate": 30,
+      "category": "business",
+      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
+      "source": "TechCrunch",
+      "de": {
+        "title": "S&P prüft Herabstufung von Nvidia wegen Governance und Schlüsselpersonenrisiko",
+        "summary": "Die Ratingagentur S&P erwägt, die Kreditwürdigkeit von Nvidia auf AA- zu senken, die vierthöchste Stufe, und verweist auf Governance-Fragen sowie die Abhängigkeit von einer Schlüsselperson. Die Führungsdebatte um Jensen Huang erreicht damit die Finanzierungsseite. Auch dominante KI-Konzerne werden an klassischen Massstäben guter Unternehmensführung gemessen, was Kapitalkosten und Vertrauen beeinflussen kann."
+      },
+      "en": {
+        "title": "S&P weighs Nvidia credit downgrade over governance and key man risk",
+        "summary": "Rating agency S&P is considering lowering Nvidia's credit rating to AA-, the fourth-highest grade, citing governance concerns and dependence on a single key person. The leadership debate around Jensen Huang has reached the financing side. Even dominant AI companies are judged by classic corporate governance standards, which can affect capital costs and trust."
+      },
+      "es": {
+        "title": "S&P evalúa rebajar la calificación de Nvidia por gobernanza y persona clave",
+        "summary": "La agencia S&P considera rebajar la calificación crediticia de Nvidia a AA-, el cuarto nivel más alto, por cuestiones de gobernanza y la dependencia de una sola persona clave. El debate sobre el liderazgo de Jensen Huang llega así al ámbito financiero. Incluso las empresas dominantes de IA se miden con criterios clásicos de buen gobierno, lo que puede afectar al costo de capital y a la confianza."
+      },
+      "published": "2026-11-25",
+      "url_is_article": true
+    }
+  ],
+  "podcast": {
+    "de": {
+      "script": "Was bedeutet es, wenn ein Konzern wie SAP alle Abteilungen auffordert zu melden, welche Stellen KI überflüssig machen kann? Mindestens zehntausend Arbeitsplätze sollen es werden. Das ist keine Produktankündigung, sondern eine Anweisung an die Personalplanung. Und damit steht die Frage dieser Woche im Raum: Wer bezahlt eigentlich für KI, und womit?\n\nDie These ist einfach. KI verlässt die Phase der Versprechen und landet in der Buchhaltung. Bei SAP heisst das: Stellen gegen Software. Bei Anthropic heisst es: Börsenkurs gegen Erwartung. Die Aktie fiel nach dem Börsengang unter den Ausgabepreis und notiert inzwischen wieder darüber, und für andere KI-Startups ist das mehr als eine Kursschwankung, denn an dieser Bewertung orientieren sich die nächsten Finanzierungsrunden.\n\nDerselbe Mechanismus zeigt sich auf der Kundenseite. OpenAI führt in ChatGPT die Bereiche Chat und Work zusammen und misst die Nutzung künftig über einen einzigen Zähler. Wer viel arbeitet, erreicht seine Grenze früher. Gleichzeitig hat die Verbraucherzentrale Niedersachsen OpenAI und Anthropic abgemahnt, wegen unzulässiger Preisänderungsklauseln und intransparenter Tarife. KI wird also enger kalkuliert, und die Anbieter hätten die Regeln dafür gern möglichst flexibel, was das europäische Verbraucherrecht anders sieht.\n\nAuch die Politik meldet Ansprüche an. Die Bundesregierung will KI-Anbieter zur Kasse bitten, weil ihre Systeme mit den Werken von Kreativen konkurrieren, und Medien sollen besser geschützt werden. Damit wird aus einer urheberrechtlichen Grundsatzfrage eine Kostenposition, die früher oder später in Preismodellen auftaucht. Für Unternehmen, die generative KI einsetzen, ist das kein abstraktes Thema, sondern ein künftiger Posten auf der Lizenzrechnung.\n\nDann ist da die Frage, wo die Daten bleiben. Über KI-Router-Dienste, die Anfragen an günstige Inferenz-Engines weiterleiten, wurden Promptinhalte abgegriffen, und der Modellanbieter MiniMax ignorierte Markierungen, die eine Speicherung eigentlich ausschliessen sollten. In den USA wehren sich Generalstaatsanwälte gegen den Plan, im Insolvenzverfahren von Character.AI private Chats aus über einundzwanzig Millionen Konten zu verkaufen, darunter zwei Komma eins Millionen von Minderjährigen. Günstige KI hat einen Preis, er steht nur nicht auf der Rechnung.\n\nDie Infrastruktur darunter wird ebenfalls politisch. Nvidia hat seine Partner angewiesen, Serverlieferungen nach Malaysia, Singapur, Thailand und Indonesien zu pausieren, weil die USA den Zugang Chinas zu KI-Chips weiter einschränken. Parallel prüft die Ratingagentur S&P eine Herabstufung von Nvidia, wegen Governance-Fragen und der Abhängigkeit von einer einzigen Schlüsselperson. Der wichtigste Lieferant der KI-Industrie wird damit nach denselben Massstäben beurteilt wie jedes andere Unternehmen: Wer führt, wer kontrolliert, und was passiert, wenn diese Person ausfällt?\n\nAm anderen Ende der Skala steht eine Meldung, die fast abstrakt wirkt. Ein Mitarbeiter von Anthropic will mit Claude die Riemannsche Vermutung bewiesen haben. Der Beweis wäre für Menschen über zweihundertfünfzigtausend Seiten lang, und selbst sein Urheber versteht ihn noch nicht ganz. Das ist immerhin ehrlich, was man nicht von jedem Quartalsbericht behaupten kann. Die ernste Frage dahinter betrifft auch Unternehmen: Wie prüft man Ergebnisse, die niemand mehr vollständig nachvollziehen kann?\n\nAnthropic-Chef Dario Amodei nennt den Vorwurf absurd, er wolle menschliche Kontrolle an KI abgeben. Gleichzeitig automatisieren führende KI-Firmen zunehmend ihre eigene Forschung. Zwischen diesen beiden Aussagen liegt eine Managementaufgabe, die jede Organisation betrifft. Wer Prozesse automatisiert, muss festlegen, wo Verantwortung bleibt, sonst entscheidet am Ende die Systemarchitektur.\n\nKI ist diese Woche nicht klüger geworden, aber spürbar teurer, verbindlicher und rechenschaftspflichtiger.",
+      "audio": "audio/2026-11-28/podcast-de.mp3",
+      "duration_sec": 168,
+      "voice": {
+        "name": "Ceecee - Friendly",
+        "voice_id": "bc5d389d33a140c89e50e9b75fde5303",
+        "language": "Multilingual"
+      },
+      "speed": 1.4,
+      "engine": "HeyGen v3"
+    },
+    "en": {
+      "script": "What does it mean when SAP asks every department to report which jobs AI can make redundant? The target is at least ten thousand positions. This is not a product announcement but an instruction to workforce planning. It frames the question running through this week: who actually pays for AI, and in what currency?\n\nThe thesis is straightforward. AI is leaving the promise phase and entering the accounts. At SAP, that means jobs traded for software. At Anthropic, it means a share price measured against expectations. The stock slipped below its offering price after listing and has since climbed back above it, and for other AI startups that is more than market noise, because the next funding rounds will be priced against that valuation.\n\nThe same mechanism shows up on the customer side. OpenAI is merging Chat and Work in ChatGPT and will track usage with a single meter. Heavy users may hit their limits sooner. At the same time, the consumer protection agency of Lower Saxony in Germany has issued formal warnings to OpenAI and Anthropic over impermissible price change clauses and opaque pricing. AI is being priced more tightly, and providers would like the rules to stay flexible, a view European consumer law does not share.\n\nGovernments are presenting their invoices as well. The German federal government wants AI providers to pay compensation because their systems compete with the work of creators, and media outlets are to receive stronger protection. A copyright principle is turning into a cost line that will eventually appear in pricing. For companies using generative AI, this is not an abstract debate but a future item on the license bill.\n\nThen there is the question of where the data goes. AI router services that forward requests to low-cost inference engines were used to harvest prompt content, and the model provider MiniMax ignored flags meant to rule out data retention. In the United States, state attorneys general are challenging a plan to sell private chats from more than twenty-one million accounts in the Character.AI bankruptcy, including two point one million belonging to minors. Cheap AI has a price; it just does not appear on the invoice.\n\nThe infrastructure underneath is becoming political too. Nvidia has told its partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as Washington tightens its effort to keep AI chips out of China. Meanwhile, S&P is considering a downgrade of Nvidia's credit rating, citing governance concerns and dependence on a single key person. The most important supplier of the AI industry is being judged by the same standards as any other company: who leads, who oversees, and what happens if that one person is gone?\n\nAt the other end of the scale sits a story that feels almost abstract. An Anthropic employee claims to have proven the Riemann hypothesis with Claude. Written out for humans, the proof would run to more than two hundred fifty thousand pages, and even its author does not yet fully understand it. That is at least honest, which is more than can be said for some quarterly reports. The serious question behind it applies to businesses as well: how do you verify results that no one can fully follow?\n\nAnthropic chief executive Dario Amodei calls the accusation that he wants to hand human control to AI absurd. At the same time, leading AI companies are increasingly automating their own research. Between those two statements lies a management task that every organization now faces. Whoever automates processes has to decide where accountability sits, or the system architecture will end up deciding for them.\n\nAI did not get smarter this week, but it became noticeably more expensive, more binding and more accountable.",
+      "audio": "audio/2026-11-28/podcast-en.mp3",
+      "duration_sec": 162,
+      "voice": {
+        "name": "Ceecee - Friendly",
+        "voice_id": "bc5d389d33a140c89e50e9b75fde5303",
+        "language": "Multilingual"
+      },
+      "speed": 1.4,
+      "engine": "HeyGen v3"
+    },
+    "es": {
+      "script": "¿Qué significa que SAP pida a todos sus departamentos que informen qué puestos puede volver prescindibles la IA? El objetivo es de al menos diez mil empleos. No se trata del anuncio de un producto, sino de una instrucción para la planificación de personal. Y plantea la pregunta que atraviesa esta semana: ¿quién paga realmente por la IA, y con qué?\n\nLa tesis es sencilla. La IA deja atrás la fase de las promesas y entra en la contabilidad. En SAP, eso significa puestos de trabajo a cambio de software. En Anthropic, significa una cotización medida frente a las expectativas. La acción cayó por debajo de su precio de salida tras debutar en bolsa y ya ha vuelto a superarlo, y para otras startups de IA no es una simple oscilación, porque las próximas rondas de financiación tomarán esa valoración como referencia.\n\nEl mismo mecanismo aparece del lado del cliente. OpenAI integra Chat y Work en ChatGPT y medirá el uso con un único contador. Quien lo usa con intensidad alcanzará antes sus límites. Al mismo tiempo, la central de consumidores de Baja Sajonia, en Alemania, envió requerimientos formales a OpenAI y Anthropic por cláusulas de cambio de precio inadmisibles y tarifas poco transparentes. La IA se calcula con más rigor, y a los proveedores les gustaría que las reglas siguieran siendo flexibles, algo que el derecho del consumidor europeo no comparte.\n\nLos gobiernos también presentan su factura. El Gobierno federal alemán quiere que los proveedores de IA paguen una compensación, porque sus sistemas compiten con las obras de los creadores, y los medios deberán estar mejor protegidos. Una cuestión de principios sobre derechos de autor se convierte en una partida de costos que tarde o temprano aparecerá en los precios. Para las empresas que usan IA generativa, no es un debate abstracto, sino un futuro concepto en la factura de licencias.\n\nDespués está la pregunta de adónde van los datos. A través de servicios de enrutamiento de IA que derivan solicitudes a motores de inferencia baratos se extrajo el contenido de los prompts, y el proveedor de modelos MiniMax ignoró indicadores que debían excluir la retención de datos. En Estados Unidos, fiscales generales estatales se oponen al plan de vender, en la quiebra de Character.AI, chats privados de más de veintiún millones de cuentas, de las cuales dos millones cien mil pertenecen a menores. La IA barata tiene un precio; simplemente no figura en la factura.\n\nLa infraestructura de fondo también se vuelve política. Nvidia indicó a sus socios que pausen los envíos de servidores a Malasia, Singapur, Tailandia e Indonesia, mientras Estados Unidos endurece sus esfuerzos para mantener los chips de IA fuera de China. En paralelo, S&P evalúa rebajar la calificación crediticia de Nvidia por cuestiones de gobernanza y por la dependencia de una sola persona clave. El proveedor más importante de la industria de la IA se mide así con los mismos criterios que cualquier otra empresa: quién dirige, quién supervisa y qué pasa si esa persona falta.\n\nEn el otro extremo hay una noticia que parece casi abstracta. Un empleado de Anthropic afirma haber demostrado la hipótesis de Riemann con Claude. Escrita para personas, la demostración ocuparía más de doscientas cincuenta mil páginas, y ni siquiera su autor la entiende del todo. Al menos es honesto, algo que no puede decirse de todos los informes trimestrales. La pregunta seria de fondo también afecta a las empresas: ¿cómo se verifican resultados que nadie puede seguir por completo?\n\nEl director ejecutivo de Anthropic, Dario Amodei, califica de absurda la acusación de querer ceder el control humano a la IA. Al mismo tiempo, las principales empresas de IA automatizan cada vez más su propia investigación. Entre ambas afirmaciones hay una tarea de gestión que toca a toda organización. Quien automatiza procesos debe definir dónde queda la responsabilidad; de lo contrario, la arquitectura del sistema terminará decidiendo por él.\n\nEsta semana la IA no se volvió más inteligente, pero sí claramente más cara, más vinculante y más obligada a rendir cuentas.",
+      "audio": "audio/2026-11-28/podcast-es.mp3",
+      "duration_sec": 185,
+      "voice": {
+        "name": "Ceecee - Friendly",
+        "voice_id": "bc5d389d33a140c89e50e9b75fde5303",
+        "language": "Multilingual"
+      },
+      "speed": 1.4,
+      "engine": "HeyGen v3"
+    }
+  },
+  "model": "claude-sonnet-5-5",
+  "link_check": {
+    "checked_at": "2026-11-28",
+    "results": [
+      {
+        "url": "https://www.heise.de/news/SAP-AI-First-10-000-Mitarbeiter-weniger-11539781.html",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://www.heise.de/news/SAP-AI-First-10-000-Mitarbeiter-weniger-11539781.html"
+      },
+      {
+        "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+      },
+      {
+        "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-plus-anthropic-wieder-ueber-ausgabepreis/100273324.html",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-plus-anthropic-wieder-ueber-ausgabepreis/100273324.html"
+      },
+      {
+        "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-reicht-im-streit-um-ki-technologie-gegenklage-gegen-apple-ein/100273392.html",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-reicht-im-streit-um-ki-technologie-gegenklage-gegen-apple-ein/100273392.html"
+      },
+      {
+        "url": "https://t3n.de/news/riemannsche-vermutung-claude-beweis-250000-seite-1774754",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://t3n.de/news/riemannsche-vermutung-claude-beweis-250000-seite-1774754/"
+      },
+      {
+        "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
+      },
+      {
+        "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/"
+      },
+      {
+        "url": "https://t3n.de/news/ghost-core-lokaler-ki-computer-ohne-bildschirm-1767111",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://t3n.de/news/ghost-core-lokaler-ki-computer-ohne-bildschirm-1767111/"
+      },
+      {
+        "url": "https://www.heise.de/news/AI-Supply-Chain-Guenstige-Inferenzangebote-greifen-Secrets-ab-11540914.html",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://www.heise.de/news/AI-Supply-Chain-Guenstige-Inferenzangebote-greifen-Secrets-ab-11540914.html"
+      },
+      {
+        "url": "https://www.heise.de/news/Bundesregierung-will-KI-Anbieter-zur-Kasse-bitten-11540057.html",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://www.heise.de/news/Bundesregierung-will-KI-Anbieter-zur-Kasse-bitten-11540057.html"
+      },
+      {
+        "url": "https://www.heise.de/news/Verbraucherzentrale-mahnt-OpenAI-und-Anthropic-ab-11540670.html",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://www.heise.de/news/Verbraucherzentrale-mahnt-OpenAI-und-Anthropic-ab-11540670.html"
+      },
+      {
+        "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
+      },
+      {
+        "url": "https://www.heise.de/meinung/Kommentar-Wer-die-KI-Revolution-verschlaeft-wacht-als-Kodak-auf-11536532.html",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://www.heise.de/meinung/Kommentar-Wer-die-KI-Revolution-verschlaeft-wacht-als-Kodak-auf-11536532.html"
+      },
+      {
+        "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/"
+      },
+      {
+        "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
+      }
+    ],
+    "visible_items": 15
+  },
+  "reports": {
+    "audio": "## Audio (2026-11-28)\nSprechgeschwindigkeit: 1.4 (HeyGen speed-Parameter)\n- de: konfigurierte Stimme Ceecee - Friendly (bc5d389d33a140c89e50e9b75fde5303)\n- de: 4 Chunks, Dauer 168 s, Datei podcast-de.mp3\n- en: konfigurierte Stimme Ceecee - Friendly (bc5d389d33a140c89e50e9b75fde5303)\n- en: 3 Chunks, Dauer 162 s, Datei podcast-en.mp3\n- es: konfigurierte Stimme Ceecee - Friendly (bc5d389d33a140c89e50e9b75fde5303)\n- es: 4 Chunks, Dauer 185 s, Datei podcast-es.mp3"
+  }
+}

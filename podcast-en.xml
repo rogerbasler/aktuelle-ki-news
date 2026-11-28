@@ -6,7 +6,12 @@
 <itunes:image href="https://news.fragroger.ai/assets/podcast-cover.png"/>
 <itunes:category text="Technology"/><itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
 <atom:link href="https://news.fragroger.ai/podcast-en.xml" rel="self" type="application/rss+xml"/>
-<item><title>KI Power Update 21 November 2026</title>
+<item><title>KI Power Update 28 November 2026</title>
+<link>https://news.fragroger.ai/en/archiv/2026-11-28/</link><guid isPermaLink="false">kipu-en-2026-11-28</guid><pubDate>Sat, 28 Nov 2026 05:00:00 +0000</pubDate>
+<description>What does it mean when SAP asks every department to report which jobs AI can make redundant? The target is at least ten thousand positions. This is not a product announcement but an instruction to workforce planning. It frames the question running through this week: who actually pays for AI, and in what currency?
+
+The thesis is straightforward. AI is leaving the promise phase and entering the acco</description><enclosure url="https://news.fragroger.ai/audio/2026-11-28/podcast-en.mp3" length="2588464" type="audio/mpeg"/>
+<itunes:duration>2:42</itunes:duration><itunes:explicit>false</itunes:explicit></item><item><title>KI Power Update 21 November 2026</title>
 <link>https://news.fragroger.ai/en/archiv/2026-11-21/</link><guid isPermaLink="false">kipu-en-2026-11-21</guid><pubDate>Sat, 21 Nov 2026 05:00:00 +0000</pubDate>
 <description>What does it mean when a record-setting IPO is followed one day later by a global sell-off? Anthropic raised almost 105 billion dollars at 83 dollars a share, and each of its seven founders took home roughly 280 million. By the second trading day the stock was down ten percent, the Nasdaq was selling off, and the S&amp;P 500 had slipped into correction.
 
