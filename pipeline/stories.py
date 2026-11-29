@@ -1,7 +1,7 @@
 """Instagram-Stories (1080x1920) aus einer Ausgabe erzeugen, im fragRoger Editorial-Collage-Stil.
 
 Sieben Slides: Cover, je die Top-Meldung der fünf Rubriken, Abschluss mit Verweis auf news.fragroger.ai.
-Ausgabe: stories/YYYY-MM-DD/story-01.png ... story-07.png plus stories.zip
+Ausgabe: stories/YYYY-MM-DD/story-01..07.png (9:16) plus ZIP, stories/YYYY-MM-DD/feed/post-01..07.png (4:5, Instagram-Karussell) plus caption.txt
 
 Aufruf: python3 pipeline/stories.py --date YYYY-MM-DD
 Benötigt: pip install playwright && python -m playwright install chromium
@@ -61,6 +61,15 @@ h1 { font-family: Anton; font-weight: 400; color: #111; text-transform: uppercas
 .tape { position: absolute; width: 230px; height: 64px; background: rgba(234,56,145,.28); transform: rotate(-8deg); }
 .big { font-family: Anton; text-transform: uppercase; line-height: 1.12; }
 .hl { background: linear-gradient(transparent 58%, rgba(192,40,110,.35) 58%); }
+body.feed, html.feed { height: 1350px; }
+body.feed .tear.top { height: 210px; }
+body.feed .brand { top: 62px; }
+body.feed .tear.bottom { height: 170px; }
+body.feed .foot { bottom: 52px; }
+body.feed .content { top: 270px; }
+body.feed h1 { margin-top: 36px; }
+body.feed .summary { margin-top: 30px; font-size: 33px; }
+body.feed .source { margin-top: 28px; }
 .url { display: inline-block; margin-top: 40px; background: #111; color: #fff; font-family: Anton; font-size: 68px; letter-spacing: 2px; padding: 18px 36px 12px; transform: rotate(1.5deg); }
 """
 
@@ -88,28 +97,30 @@ def title_size(title):
     return 76
 
 
-def page(body, kw):
-    return f"""<!doctype html><html lang="de"><head><meta charset="utf-8"><style>{CSS.replace('{fonts}', FONTS.as_uri())}</style></head>
-<body><div class="tear top"></div><div class="brand"><span class="name">KI POWER UPDATE</span><span class="kw">KW {kw}</span></div>
+def page(body, kw, feed=False):
+    return f"""<!doctype html><html lang="de" class="{'feed' if feed else ''}"><head><meta charset="utf-8"><style>{CSS.replace('{fonts}', FONTS.as_uri())}</style></head>
+<body class="{'feed' if feed else ''}"><div class="tear top"></div><div class="brand"><span class="name">KI POWER UPDATE</span><span class="kw">KW {kw}</span></div>
 {body}
 <div class="tear bottom"></div><div class="foot"><span><b>#fragRoger</b> · news.fragroger.ai</span><span>mit ki-power.me</span></div></body></html>"""
 
 
-def build_slides(ed):
+def build_slides(ed, feed=False):
+    k = 0.72 if feed else 1.0
+    sz = lambda v: int(v * k)
     d = dt.date.fromisoformat(ed["date"])
     kw = ed.get("week") or d.isocalendar()[1]
     items = ed["items"]
     slides = []
 
     slides.append(page(f"""
-<div class="tape" style="top:470px;left:640px"></div>
-<div class="content" style="top:520px">
-  <div class="marker" style="font-size:64px;transform:rotate(-3deg)">Deine KI-Woche</div>
-  <div class="big" style="font-size:210px;margin-top:30px">Was <span class="hl">zählt.</span></div>
-  <div class="big" style="font-size:96px;margin-top:40px;color:#1f3fbf">5 Meldungen<br>in 60 Sekunden</div>
+<div class="tape" style="top:{sz(470) if feed else 470}px;left:640px"></div>
+<div class="content" style="top:{sz(520) if feed else 520}px">
+  <div class="marker" style="font-size:{sz(64)}px;transform:rotate(-3deg)">Deine KI-Woche</div>
+  <div class="big" style="font-size:{sz(210)}px;margin-top:30px">Was <span class="hl">zählt.</span></div>
+  <div class="big" style="font-size:{sz(96)}px;margin-top:40px;color:#1f3fbf">5 Meldungen<br>in 60 Sekunden</div>
   <div class="summary" style="margin-top:70px">{len(items)} Meldungen aus t3n, heise, Handelsblatt und TechCrunch, eingeordnet für Unternehmer:innen.</div>
   <div class="source">{date_de(d)}</div>
-</div>""", kw))
+</div>""", kw, feed))
 
     for idx, (key, label) in enumerate(RUBRIKEN, 1):
         it = next((i for i in items if i.get("category") == key), None)
@@ -119,42 +130,65 @@ def build_slides(ed):
         slides.append(page(f"""
 <div class="content">
   <span class="label">{label}</span><span class="count">{idx:02d}/05</span>
-  <h1 style="font-size:{title_size(t)}px">{html.escape(t)}</h1>
+  <h1 style="font-size:{sz(title_size(t))}px">{html.escape(t)}</h1>
   <div class="summary">{html.escape(first_sentences(it['de']['summary']))}</div>
   <div class="source">Quelle: {html.escape(it['source'])}</div>
-</div>""", kw))
+</div>""", kw, feed))
 
     slides.append(page(f"""
-<div class="tape" style="top:500px;left:90px;transform:rotate(6deg)"></div>
-<div class="content" style="top:560px">
-  <div class="marker" style="font-size:60px">Mehr davon?</div>
-  <div class="big" style="font-size:150px;margin-top:24px">Alle {len(items)}<br><span class="hl">Meldungen</span></div>
-  <div class="big" style="font-size:84px;margin-top:36px;color:#1f3fbf">+ Podcast in 2 Minuten<br>DE · EN · ES</div>
+<div class="tape" style="top:{250 if feed else 500}px;left:90px;transform:rotate(6deg)"></div>
+<div class="content" style="top:{300 if feed else 560}px">
+  <div class="marker" style="font-size:{sz(60)}px">Mehr davon?</div>
+  <div class="big" style="font-size:{sz(150)}px;margin-top:24px">Alle {len(items)}<br><span class="hl">Meldungen</span></div>
+  <div class="big" style="font-size:{sz(84)}px;margin-top:36px;color:#1f3fbf">+ Podcast in 2 Minuten<br>DE · EN · ES</div>
   <div class="url">news.fragroger.ai</div>
-  <div class="summary" style="margin-top:70px;font-size:36px">Jeden Samstag neu. Link-Sticker hier setzen.</div>
-</div>""", kw))
+  <div class="summary" style="margin-top:70px;font-size:36px">Jeden Samstag neu. {"Link in Bio." if feed else "Link-Sticker hier setzen."}</div>
+</div>""", kw, feed))
     return slides
+
+
+CAPTION = """KI Power Update, KW {kw}: die fünf Meldungen der Woche, die für Unternehmer:innen zählen.
+
+{lines}
+
+Alle {n} Meldungen und der 2-Minuten-Podcast: news.fragroger.ai (Link in Bio)
+
+#fragRoger"""
+
+
+def caption(ed):
+    lines = []
+    for idx, (key, label) in enumerate(RUBRIKEN, 1):
+        it = next((i for i in ed["items"] if i.get("category") == key), None)
+        if it:
+            lines.append(f"{idx}. {label}: {it['de']['title']}")
+    return CAPTION.format(kw=ed.get("week"), lines="\n".join(lines), n=len(ed["items"]))
 
 
 def render(date_str):
     ed = json.loads((ROOT / "data" / "editions" / f"{date_str}.json").read_text(encoding="utf-8"))
     out = ROOT / "stories" / date_str
-    out.mkdir(parents=True, exist_ok=True)
+    feed_dir = out / "feed"
+    feed_dir.mkdir(parents=True, exist_ok=True)
     from playwright.sync_api import sync_playwright
     files = []
     with sync_playwright() as p:
         browser = p.chromium.launch()
-        pg = browser.new_page(viewport={"width": 1080, "height": 1920})
-        for n, markup in enumerate(build_slides(ed), 1):
-            tmp = out / f"_slide-{n:02d}.html"
-            tmp.write_text(markup, encoding="utf-8")
-            pg.goto(tmp.as_uri())
-            pg.wait_for_timeout(300)
-            f = out / f"story-{n:02d}.png"
-            pg.screenshot(path=str(f))
-            tmp.unlink()
-            files.append(f)
+        for feed, folder, prefix, h in ((False, out, "story", 1920), (True, feed_dir, "post", 1350)):
+            pg = browser.new_page(viewport={"width": 1080, "height": h})
+            for n, markup in enumerate(build_slides(ed, feed), 1):
+                tmp = folder / f"_slide-{n:02d}.html"
+                tmp.write_text(markup, encoding="utf-8")
+                pg.goto(tmp.as_uri())
+                pg.wait_for_timeout(300)
+                f = folder / f"{prefix}-{n:02d}.png"
+                pg.screenshot(path=str(f))
+                tmp.unlink()
+                if not feed:
+                    files.append(f)
+            pg.close()
         browser.close()
+    (feed_dir / "caption.txt").write_text(caption(ed), encoding="utf-8")
     with zipfile.ZipFile(out / f"ki-power-update-stories-{date_str}.zip", "w", zipfile.ZIP_DEFLATED) as z:
         for f in files:
             z.write(f, f.name)
