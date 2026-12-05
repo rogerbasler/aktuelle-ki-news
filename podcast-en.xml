@@ -6,7 +6,12 @@
 <itunes:image href="https://news.fragroger.ai/assets/podcast-cover.png"/>
 <itunes:category text="Technology"/><itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
 <atom:link href="https://news.fragroger.ai/podcast-en.xml" rel="self" type="application/rss+xml"/>
-<item><title>KI Power Update 28 November 2026</title>
+<item><title>KI Power Update 5 December 2026</title>
+<link>https://news.fragroger.ai/en/archiv/2026-12-05/</link><guid isPermaLink="false">kipu-en-2026-12-05</guid><pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<description>What is a chipmaker worth when Congress no longer believes its CEO? That question hung over Nvidia this week, and it reaches far beyond a single company. Senators from both parties questioned Jensen Huang about chip smuggling to China, his relationship with Donald Trump and an affair with a former Megaspeed executive. The hearing was supposed to calm things down. It did the opposite.
+
+A few days l</description><enclosure url="https://news.fragroger.ai/audio/2026-12-05/podcast-en.mp3" length="2392023" type="audio/mpeg"/>
+<itunes:duration>2:29</itunes:duration><itunes:explicit>false</itunes:explicit></item><item><title>KI Power Update 28 November 2026</title>
 <link>https://news.fragroger.ai/en/archiv/2026-11-28/</link><guid isPermaLink="false">kipu-en-2026-11-28</guid><pubDate>Sat, 28 Nov 2026 05:00:00 +0000</pubDate>
 <description>What does it mean when SAP asks every department to report which jobs AI can make redundant? The target is at least ten thousand positions. This is not a product announcement but an instruction to workforce planning. It frames the question running through this week: who actually pays for AI, and in what currency?
 

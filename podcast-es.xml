@@ -6,7 +6,10 @@
 <itunes:image href="https://news.fragroger.ai/assets/podcast-cover.png"/>
 <itunes:category text="Technology"/><itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
 <atom:link href="https://news.fragroger.ai/podcast-es.xml" rel="self" type="application/rss+xml"/>
-<item><title>KI Power Update 28 de noviembre de 2026</title>
+<item><title>KI Power Update 5 de diciembre de 2026</title>
+<link>https://news.fragroger.ai/es/archiv/2026-12-05/</link><guid isPermaLink="false">kipu-es-2026-12-05</guid><pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<description>¿Cuánto vale un fabricante de chips cuando el Congreso ya no le cree a su director ejecutivo? Esa pregunta pesó esta semana sobre Nvidia y va mucho más allá de una sola empresa. Senadores de ambos partidos interrogaron a Jensen Huang sobre el contrabando de chips hacia China, su relación con Donald Trump y un romance con una exejecutiva de Megaspeed. La audiencia debía tranquilizar. Consiguió lo c</description><enclosure url="https://news.fragroger.ai/audio/2026-12-05/podcast-es.mp3" length="2692536" type="audio/mpeg"/>
+<itunes:duration>2:48</itunes:duration><itunes:explicit>false</itunes:explicit></item><item><title>KI Power Update 28 de noviembre de 2026</title>
 <link>https://news.fragroger.ai/es/archiv/2026-11-28/</link><guid isPermaLink="false">kipu-es-2026-11-28</guid><pubDate>Sat, 28 Nov 2026 05:00:00 +0000</pubDate>
 <description>¿Qué significa que SAP pida a todos sus departamentos que informen qué puestos puede volver prescindibles la IA? El objetivo es de al menos diez mil empleos. No se trata del anuncio de un producto, sino de una instrucción para la planificación de personal. Y plantea la pregunta que atraviesa esta semana: ¿quién paga realmente por la IA, y con qué?
 

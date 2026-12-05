@@ -6,7 +6,10 @@
 <itunes:image href="https://news.fragroger.ai/assets/podcast-cover.png"/>
 <itunes:category text="Technology"/><itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
 <atom:link href="https://news.fragroger.ai/podcast-de.xml" rel="self" type="application/rss+xml"/>
-<item><title>KI Power Update 28. November 2026</title>
+<item><title>KI Power Update 5. Dezember 2026</title>
+<link>https://news.fragroger.ai/archiv/2026-12-05/</link><guid isPermaLink="false">kipu-de-2026-12-05</guid><pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+<description>Was ist ein Chipkonzern wert, wenn der Kongress seinem Chef nicht mehr glaubt? Diese Frage stand diese Woche über Nvidia, und sie reicht weit über ein einzelnes Unternehmen hinaus. Senatorinnen und Senatoren beider Parteien haben Jensen Huang zu Chipschmuggel nach China, zu seiner Nähe zu Donald Trump und zu einer Affäre mit einer früheren Megaspeed-Managerin befragt. Die Anhörung sollte beruhigen</description><enclosure url="https://news.fragroger.ai/audio/2026-12-05/podcast-de.mp3" length="2585120" type="audio/mpeg"/>
+<itunes:duration>2:42</itunes:duration><itunes:explicit>false</itunes:explicit></item><item><title>KI Power Update 28. November 2026</title>
 <link>https://news.fragroger.ai/archiv/2026-11-28/</link><guid isPermaLink="false">kipu-de-2026-11-28</guid><pubDate>Sat, 28 Nov 2026 05:00:00 +0000</pubDate>
 <description>Was bedeutet es, wenn ein Konzern wie SAP alle Abteilungen auffordert zu melden, welche Stellen KI überflüssig machen kann? Mindestens zehntausend Arbeitsplätze sollen es werden. Das ist keine Produktankündigung, sondern eine Anweisung an die Personalplanung. Und damit steht die Frage dieser Woche im Raum: Wer bezahlt eigentlich für KI, und womit?
 

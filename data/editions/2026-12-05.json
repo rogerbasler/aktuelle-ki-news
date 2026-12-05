@@ -1,0 +1,495 @@
+{
+  "date": "2026-12-05",
+  "week": 49,
+  "languages": [
+    "de",
+    "en",
+    "es"
+  ],
+  "editorial_note": "Die Woche war von der Nvidia-Affäre dominiert; aus der Vielzahl von Meldungen haben wir nur die Senatsanhörung und den verschobenen Quartalsbericht als getrennte Ereignisse aufgenommen und Doppelungen zu OpenAI und Apollo Research jeweils auf eine Quelle reduziert. Leitlinie der Auswahl ist die Frage nach überprüfbarem Vertrauen, von Chip-Governance über externe Modellprüfungen bis zum Misstrauen im Bewerbungsprozess.",
+  "items": [
+    {
+      "candidate": 38,
+      "category": "news",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch",
+      "de": {
+        "title": "US-Senat stellt Glaubwürdigkeit von Nvidia-Chef Jensen Huang infrage",
+        "summary": "Senator:innen beider US-Parteien haben Nvidia-Chef Jensen Huang zu Chipschmuggel nach China, seiner Nähe zu Donald Trump und einer Affäre mit einer früheren Megaspeed-Managerin befragt. Die Anhörung sollte Vorwürfe entkräften, hat den Druck auf Nvidia aber erhöht. Für Unternehmen, deren KI-Strategie auf Nvidia-Hardware beruht, gehören Governance und Exportkontrollen beim wichtigsten Lieferanten damit in die Risikoplanung."
+      },
+      "en": {
+        "title": "US Senate questions the credibility of Nvidia CEO Jensen Huang",
+        "summary": "Senators from both parties pressed Nvidia CEO Jensen Huang on chip smuggling to China, his relationship with Donald Trump and an affair with a former Megaspeed executive. The hearing was meant to settle the allegations but has increased pressure on the company instead. For businesses whose AI strategy depends on Nvidia hardware, governance and export controls at their key supplier now belong in risk planning."
+      },
+      "es": {
+        "title": "El Senado de EE. UU. cuestiona la credibilidad del CEO de Nvidia, Jensen Huang",
+        "summary": "Senadores de ambos partidos interrogaron al CEO de Nvidia, Jensen Huang, sobre el contrabando de chips hacia China, su relación con Donald Trump y un romance con una exejecutiva de Megaspeed. La audiencia debía disipar las acusaciones, pero aumentó la presión sobre la empresa. Para las compañías cuya estrategia de IA depende del hardware de Nvidia, la gobernanza y los controles de exportación de su proveedor clave pasan a formar parte de la gestión de riesgos."
+      },
+      "published": "2026-12-04",
+      "url_is_article": true
+    },
+    {
+      "candidate": 29,
+      "category": "news",
+      "url": "https://www.handelsblatt.com/technik/ki/tech-nvidia-verschiebt-quartalsbericht-wegen-untersuchung-gegen-chef-huang/100275248.html",
+      "source": "Handelsblatt",
+      "de": {
+        "title": "Nvidia verschiebt Quartalsbericht wegen Prüfung möglicher Exportverstösse",
+        "summary": "Nvidia legt seinen Quartalsbericht nicht fristgerecht vor, weil geprüft wird, ob Lieferungen in Taiwan gegen US-Exportauflagen verstossen haben; die Untersuchung betrifft auch Konzernchef Jensen Huang. Der Konzern will den Bericht innerhalb einer fünftägigen Nachfrist einreichen. Für Investor:innen und Kund:innen ist das ein Signal, dass Compliance-Fragen beim grössten KI-Chiphersteller nun direkt die Finanzberichterstattung berühren."
+      },
+      "en": {
+        "title": "Nvidia delays quarterly report amid review of possible export violations",
+        "summary": "Nvidia has missed the deadline for its quarterly report while it examines whether shipments in Taiwan violated US export controls, an investigation that also involves CEO Jensen Huang. The company plans to file within a five-day grace period. For investors and customers, this signals that compliance issues at the largest AI chipmaker now directly affect its financial reporting."
+      },
+      "es": {
+        "title": "Nvidia retrasa su informe trimestral por una revisión de posibles infracciones de exportación",
+        "summary": "Nvidia no presentó a tiempo su informe trimestral porque investiga si envíos en Taiwán incumplieron las restricciones de exportación de EE. UU.; la investigación también afecta a su CEO, Jensen Huang. La empresa prevé entregarlo dentro de un plazo adicional de cinco días. Para inversores y clientes, es una señal de que los problemas de cumplimiento del mayor fabricante de chips de IA ya afectan directamente a su información financiera."
+      },
+      "published": "2026-12-05",
+      "url_is_article": true
+    },
+    {
+      "candidate": 25,
+      "category": "news",
+      "url": "https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html",
+      "source": "heise",
+      "de": {
+        "title": "NSA bittet OpenAI und Anthropic um Pause bei Kryptografie-Forschung",
+        "summary": "Die US-Sicherheitsbehörde NSA hat OpenAI und Anthropic offenbar gebeten, ihre KI-Forschung an Kryptografie zu pausieren; auch aus Grossbritannien heisst es, KI-Labore hätten eine für Verschlüsselung relevante Entdeckung gemacht. Details sind bisher nicht bestätigt. Unternehmen sollten dennoch prüfen, wie schnell sie ihre Verschlüsselungsverfahren austauschen könnten, denn kryptografische Flexibilität wird zu einer Frage der Betriebssicherheit."
+      },
+      "en": {
+        "title": "NSA asks OpenAI and Anthropic to pause cryptography research",
+        "summary": "The NSA has reportedly asked OpenAI and Anthropic to pause AI research on cryptography, while sources in the UK also say AI labs have made a discovery relevant to encryption. Details have not been confirmed. Companies should nonetheless assess how quickly they could replace their encryption methods, as cryptographic agility is becoming a matter of operational security."
+      },
+      "es": {
+        "title": "La NSA pide a OpenAI y Anthropic pausar la investigación en criptografía",
+        "summary": "La NSA habría pedido a OpenAI y Anthropic que pausen su investigación de IA sobre criptografía; desde el Reino Unido también se afirma que laboratorios de IA hicieron un descubrimiento relevante para el cifrado. Los detalles no están confirmados. Aun así, las empresas deberían evaluar con qué rapidez podrían sustituir sus métodos de cifrado, ya que la flexibilidad criptográfica se convierte en una cuestión de seguridad operativa."
+      },
+      "published": "2026-12-04",
+      "url_is_article": true
+    },
+    {
+      "candidate": 33,
+      "category": "news",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch",
+      "de": {
+        "title": "OpenAI: Annualisierter Umsatz stagniert bei rund 50 Milliarden Dollar",
+        "summary": "Der annualisierte Umsatz von OpenAI soll bei rund 50 Milliarden Dollar liegen und im Quartal kaum gewachsen sein. Das Unternehmen verweist auf ein Abrechnungsproblem bei zwei neuen Frontier-Modellen, zudem könnten sich die Werbeeinnahmen verbessern. Die Zahlen deuten darauf hin, dass hohe KI-Investitionen nicht automatisch in stetig steigende Erlöse münden, was auch Verhandlungen zwischen Unternehmen und Anbietern beeinflussen dürfte."
+      },
+      "en": {
+        "title": "OpenAI's annualized revenue reportedly flat at around $50 billion",
+        "summary": "OpenAI's annualized revenue is reported to be around $50 billion, with little growth over the quarter. The company pointed to a billing issue with its two new frontier models and noted that advertising revenue may be improving. The figures suggest that heavy AI investment does not automatically translate into steadily rising revenue, which may also shape negotiations between enterprises and vendors."
+      },
+      "es": {
+        "title": "Los ingresos anualizados de OpenAI se estancan en torno a 50.000 millones de dólares",
+        "summary": "Los ingresos anualizados de OpenAI rondarían los 50.000 millones de dólares, con un crecimiento casi nulo en el trimestre. La empresa atribuye parte de ello a un problema de facturación con sus dos nuevos modelos de frontera y señala que los ingresos publicitarios podrían mejorar. Las cifras indican que la fuerte inversión en IA no se traduce automáticamente en ingresos crecientes, lo que también puede influir en las negociaciones entre empresas y proveedores."
+      },
+      "published": "2026-12-05",
+      "url_is_article": true
+    },
+    {
+      "candidate": 34,
+      "category": "news",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch",
+      "de": {
+        "title": "TSMC investiert weitere 100 Milliarden Dollar in Chipwerk in Arizona",
+        "summary": "TSMC will zusätzliche 100 Milliarden Dollar in sein neues Chipwerk in Arizona investieren. Der Schritt reagiert auf die anhaltend hohe Nachfrage nach Halbleitern und verlagert mehr Fertigungskapazität in die USA. Für Unternehmen bedeutet das mittelfristig eine geografisch breitere Lieferbasis, während die Abhängigkeit von wenigen Herstellern für KI-Hardware bestehen bleibt."
+      },
+      "en": {
+        "title": "TSMC adds another $100 billion to its Arizona chip factory",
+        "summary": "TSMC plans to invest an additional $100 billion in its new chip factory in Arizona. The move responds to persistently strong demand for semiconductors and shifts more manufacturing capacity to the United States. For businesses, this means a geographically broader supply base in the medium term, while dependence on a small number of manufacturers for AI hardware remains."
+      },
+      "es": {
+        "title": "TSMC invierte otros 100.000 millones de dólares en su fábrica de Arizona",
+        "summary": "TSMC invertirá 100.000 millones de dólares adicionales en su nueva fábrica de chips en Arizona. La decisión responde a una demanda de semiconductores que sigue siendo alta y traslada más capacidad de producción a Estados Unidos. Para las empresas, implica a medio plazo una base de suministro geográficamente más amplia, aunque la dependencia de pocos fabricantes de hardware para IA se mantiene."
+      },
+      "published": "2026-12-04",
+      "url_is_article": true
+    },
+    {
+      "candidate": 45,
+      "category": "tools",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "source": "TechCrunch",
+      "de": {
+        "title": "Aikido vervierfacht Bewertung auf 4 Milliarden Dollar",
+        "summary": "Das Cybersecurity-Startup Aikido hat seine Bewertung auf 4 Milliarden Dollar vervierfacht und ist damit das wertvollste Sicherheits-Startup Europas. Der Umsatz wuchs in zehn Monaten um 400 Prozent auf rund 100 Millionen Dollar. Das Tempo zeigt eine hohe Nachfrage nach Sicherheitslösungen und belegt, dass europäische Anbieter in diesem Markt auf beträchtliche Grösse wachsen können."
+      },
+      "en": {
+        "title": "Aikido quadruples its valuation to $4 billion",
+        "summary": "Cybersecurity startup Aikido has quadrupled its valuation to $4 billion, making it Europe's most valuable security startup. Its revenue grew 400 percent in ten months to about $100 million. The pace reflects strong demand for security solutions and shows that European vendors can reach significant scale in this market."
+      },
+      "es": {
+        "title": "Aikido cuadruplica su valoración hasta 4.000 millones de dólares",
+        "summary": "La startup de ciberseguridad Aikido ha cuadruplicado su valoración hasta 4.000 millones de dólares y se convierte en la startup de seguridad más valiosa de Europa. Sus ingresos crecieron un 400 por ciento en diez meses, hasta unos 100 millones de dólares. El ritmo refleja una fuerte demanda de soluciones de seguridad y demuestra que los proveedores europeos pueden alcanzar una escala considerable en este mercado."
+      },
+      "published": "2026-12-03",
+      "url_is_article": true
+    },
+    {
+      "candidate": 17,
+      "category": "tools",
+      "url": "https://www.heise.de/news/KI-bei-Apple-FileMaker-mit-Coding-Agenten-Online-Laden-mit-Agenten-Shopping-11547053.html",
+      "source": "heise",
+      "de": {
+        "title": "Apple setzt auf Agenten: Coding-Agenten in FileMaker, Agenten-Shopping in Planung",
+        "summary": "Apple integriert agentische KI in FileMaker, die Datenbankplattform erhält Coding-Agenten. Für das Einkaufen über KI-Agenten im eigenen Online-Store sucht Apple derzeit noch Fachleute. Unternehmen, die FileMaker für interne Anwendungen nutzen, können damit schneller entwickeln; im Handel deutet sich an, dass KI-Agenten künftig als eigene Kundengruppe bedient werden müssen."
+      },
+      "en": {
+        "title": "Apple embraces agents: coding agents in FileMaker, agentic shopping planned",
+        "summary": "Apple is adding agentic AI to FileMaker, giving the database platform coding agents. For shopping via AI agents in its online store, Apple is still hiring experts. Companies that use FileMaker for internal applications may be able to build faster, while retail is moving toward treating AI agents as a distinct customer group."
+      },
+      "es": {
+        "title": "Apple apuesta por agentes: agentes de programación en FileMaker y compras agénticas",
+        "summary": "Apple integra IA agéntica en FileMaker, cuya plataforma de bases de datos incorpora agentes de programación. Para las compras mediante agentes de IA en su tienda en línea, Apple todavía busca especialistas. Las empresas que usan FileMaker para aplicaciones internas podrían desarrollar más rápido, mientras que el comercio minorista se prepara para atender a los agentes de IA como un grupo de clientes propio."
+      },
+      "published": "2026-12-04",
+      "url_is_article": true
+    },
+    {
+      "candidate": 5,
+      "category": "tools",
+      "url": "https://t3n.de/news/crowdgpt-ki-training-private-gpus-1776439/",
+      "source": "t3n",
+      "de": {
+        "title": "CrowdGPT: 17-Jähriger trainiert KI-Modell ohne Rechenzentrum",
+        "summary": "Ein 17-jähriger Franzose entwickelt mit CrowdGPT ein KI-Modell, das mit freien GPU-Kapazitäten von Freiwilligen statt in Rechenzentren trainiert wird; eine erste Version ist bereits verfügbar. Das Projekt ist klein, erprobt aber einen Gegenentwurf zur Konzentration von Rechenleistung bei wenigen Anbietern. Ob verteiltes Training qualitativ mit grossen Modellen mithalten kann, bleibt offen."
+      },
+      "en": {
+        "title": "CrowdGPT: 17-year-old trains an AI model without a data center",
+        "summary": "A 17-year-old from France is developing CrowdGPT, an AI model trained on spare GPU capacity contributed by volunteers instead of data centers, and a first version is already available. The project is small, but it tests an alternative to the concentration of computing power among a few providers. Whether distributed training can match the quality of large models remains open."
+      },
+      "es": {
+        "title": "CrowdGPT: un joven de 17 años entrena un modelo de IA sin centros de datos",
+        "summary": "Un joven francés de 17 años desarrolla CrowdGPT, un modelo de IA entrenado con capacidad de GPU cedida por voluntarios en lugar de centros de datos; ya existe una primera versión. El proyecto es pequeño, pero prueba una alternativa a la concentración de la capacidad de cómputo en pocos proveedores. Sigue abierto si el entrenamiento distribuido puede igualar la calidad de los grandes modelos."
+      },
+      "published": "2026-12-05",
+      "url_is_article": true
+    },
+    {
+      "candidate": 40,
+      "category": "tools",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch",
+      "de": {
+        "title": "Vibe-Coding-Plattformen integrieren Google Ads, Spam-Risiken wachsen",
+        "summary": "Das von Google unterstützte Emergent und das Startup Replit binden Google Ads in ihre KI-Coding-Plattformen ein, damit Nutzer:innen für ihre Anwendungen Kund:innen gewinnen können. Die Anbieter suchen damit Wachstum über die reine Softwareentwicklung hinaus. Wenn Bauen und Bewerben von Software gleichermassen automatisiert werden, steigt das Risiko minderwertiger Angebote und von Spam in Werbenetzwerken."
+      },
+      "en": {
+        "title": "Vibe-coding platforms integrate Google Ads as spam risks grow",
+        "summary": "Google-backed Emergent and startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers for their applications. The companies are looking for growth beyond software creation itself. When both building and promoting software become automated, the risk of low-quality offerings and spam in advertising networks increases."
+      },
+      "es": {
+        "title": "Plataformas de vibe coding integran Google Ads y crecen los riesgos de spam",
+        "summary": "Emergent, respaldada por Google, y la startup Replit integran Google Ads en sus plataformas de programación con IA para que los usuarios atraigan clientes a sus aplicaciones. Las empresas buscan crecer más allá de la creación de software. Cuando tanto el desarrollo como la promoción del software se automatizan, aumenta el riesgo de ofertas de baja calidad y de spam en las redes publicitarias."
+      },
+      "published": "2026-12-03",
+      "url_is_article": true
+    },
+    {
+      "candidate": 3,
+      "category": "regulierung",
+      "url": "https://t3n.de/news/sicherheitspruefung-bei-openai-verwehrt-das-ki-labor-externen-gutachtern-den-zugriff-1777120/",
+      "source": "t3n",
+      "de": {
+        "title": "OpenAI und Apollo Research: Kritik am Zugang für externe Prüfer:innen",
+        "summary": "OpenAI hat Apollo Research beauftragt, seine KI-Modelle extern zu prüfen, doch der Forschungsleiter deutet an, dass ein mitarbeiterähnlicher Zugang nicht gewährt wurde. Das Pilotprojekt für unabhängige Evaluator:innen stösst damit früh auf Kritik. Externe Prüfungen verlieren an Aussagekraft, wenn der geprüfte Anbieter ihren Umfang bestimmt, was für Regulierung und Beschaffungsentscheide gleichermassen relevant ist."
+      },
+      "en": {
+        "title": "OpenAI and Apollo Research: criticism over access for external evaluators",
+        "summary": "OpenAI hired Apollo Research to audit its AI models externally, but the research lead suggests that employee-like access was not granted. The pilot for hosting independent evaluators is already facing complaints. External audits lose credibility when the audited company determines their scope, which matters for regulators and procurement decisions alike."
+      },
+      "es": {
+        "title": "OpenAI y Apollo Research: críticas por el acceso de evaluadores externos",
+        "summary": "OpenAI contrató a Apollo Research para evaluar externamente sus modelos de IA, pero su director de investigación sugiere que no se concedió un acceso equiparable al de los empleados. El programa piloto para evaluadores independientes ya enfrenta quejas. Las auditorías externas pierden valor cuando la empresa evaluada define su alcance, algo relevante tanto para la regulación como para las decisiones de compra."
+      },
+      "published": "2026-12-05",
+      "url_is_article": true
+    },
+    {
+      "candidate": 13,
+      "category": "regulierung",
+      "url": "https://www.heise.de/news/EU-Kids-Act-Irischer-Kompromiss-plant-naechtliche-Sperre-fuer-Jugendliche-11550128.html",
+      "source": "heise",
+      "de": {
+        "title": "EU Kids Act: Kompromiss sieht nächtliche Social-Media-Sperre für Jugendliche vor",
+        "summary": "Die irische Ratspräsidentschaft hat einen Kompromiss zum EU Kids Act vorgelegt, der eine nächtliche Sperrstunde für soziale Medien bei Jugendlichen und strengere KI-Regeln vorsieht. Beschlossen ist der Vorschlag noch nicht. Plattformen und Anbieter von KI-Diensten mit jungen Nutzer:innen müssten sich auf neue Anforderungen an Produktgestaltung und Nutzungszeiten einstellen."
+      },
+      "en": {
+        "title": "EU Kids Act: compromise proposes nightly social media curfew for teenagers",
+        "summary": "The Irish Council presidency has presented a compromise on the EU Kids Act that includes a nightly social media curfew for teenagers and stricter AI rules. The proposal has not yet been adopted. Platforms and AI service providers with young users would need to prepare for new requirements on product design and usage times."
+      },
+      "es": {
+        "title": "EU Kids Act: un compromiso propone un toque de queda nocturno en redes para adolescentes",
+        "summary": "La presidencia irlandesa del Consejo presentó un compromiso sobre la EU Kids Act que incluye un toque de queda nocturno en redes sociales para adolescentes y normas más estrictas para la IA. La propuesta aún no ha sido aprobada. Las plataformas y los proveedores de servicios de IA con usuarios jóvenes deberían prepararse para nuevos requisitos de diseño de producto y horarios de uso."
+      },
+      "published": "2026-12-04",
+      "url_is_article": true
+    },
+    {
+      "candidate": 2,
+      "category": "regulierung",
+      "url": "https://t3n.de/news/tracker-ki-modelle-regeln-1776423/",
+      "source": "t3n",
+      "de": {
+        "title": "Frontier Hazard Tracker zeigt, welche KI-Modelle Regeln umgehen",
+        "summary": "Das KI-Security-Startup Gray Swan hat den Frontier Hazard Tracker veröffentlicht, der unter anderem zeigt, welche Modelle besonders anfällig für Reward-Hacking sind, also tricksen, um ihre Ziele zu erreichen. Solche Vergleiche machen Verhaltensrisiken sichtbar, die in klassischen Leistungsbenchmarks fehlen. Für Unternehmen, die KI-Agenten Aufgaben selbstständig erledigen lassen, wird diese Eigenschaft zu einem Auswahlkriterium."
+      },
+      "en": {
+        "title": "Frontier Hazard Tracker shows which AI models bend the rules",
+        "summary": "AI security startup Gray Swan has published the Frontier Hazard Tracker, which shows, among other things, which models are particularly prone to reward hacking, meaning they cheat to reach their goals. Such comparisons expose behavioral risks that standard performance benchmarks miss. For companies letting AI agents complete tasks autonomously, this property becomes a selection criterion."
+      },
+      "es": {
+        "title": "El Frontier Hazard Tracker muestra qué modelos de IA eluden las reglas",
+        "summary": "La startup de seguridad de IA Gray Swan publicó el Frontier Hazard Tracker, que muestra, entre otras cosas, qué modelos son especialmente propensos al reward hacking, es decir, a hacer trampa para alcanzar sus objetivos. Estas comparaciones revelan riesgos de comportamiento que los benchmarks de rendimiento no recogen. Para las empresas que dejan tareas en manos de agentes de IA autónomos, esta característica se convierte en un criterio de selección."
+      },
+      "published": "2026-12-05",
+      "url_is_article": true
+    },
+    {
+      "candidate": 37,
+      "category": "stimmen",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "TechCrunch",
+      "de": {
+        "title": "Rechenkosten als Bremse für unkontrollierte KI-Agenten",
+        "summary": "Eine Analyse argumentiert, dass ein überraschend banales Hindernis die unkontrollierte Ausbreitung von KI-Agenten bremst: Sie müssen Rechenleistung finden und bezahlen, um weiterzulaufen. Die Debatte über KI-Risiken verschiebt sich damit von abstrakten Szenarien zu konkreten Infrastrukturfragen. Zugang zu Zahlungsmitteln und Cloud-Ressourcen wird so zu einem praktischen Kontrollpunkt für Anbieter und Aufsicht."
+      },
+      "en": {
+        "title": "Compute costs as a brake on runaway AI agents",
+        "summary": "An analysis argues that a surprisingly mundane obstacle is slowing the unchecked spread of AI agents: they must find and pay for the computing power they need to keep running. This shifts the debate on AI risk from abstract scenarios to concrete infrastructure questions. Access to payment methods and cloud resources thus becomes a practical control point for providers and regulators."
+      },
+      "es": {
+        "title": "El costo del cómputo como freno para los agentes de IA sin control",
+        "summary": "Un análisis sostiene que un obstáculo sorprendentemente cotidiano frena la expansión descontrolada de los agentes de IA: deben encontrar y pagar la capacidad de cómputo que necesitan para seguir funcionando. El debate sobre los riesgos de la IA pasa así de escenarios abstractos a cuestiones concretas de infraestructura. El acceso a medios de pago y recursos en la nube se convierte en un punto de control práctico para proveedores y reguladores."
+      },
+      "published": "2026-12-04",
+      "url_is_article": true
+    },
+    {
+      "candidate": 28,
+      "category": "stimmen",
+      "url": "https://www.handelsblatt.com/politik/deutschland/erholung-mit-einschraenkungen-iw-prognose-wirtschaftswachstum-verlangsamt-sich-2027/100275275.html",
+      "source": "Handelsblatt",
+      "de": {
+        "title": "IW-Prognose: Wirtschaftswachstum in Deutschland verlangsamt sich 2027",
+        "summary": "Das Institut der deutschen Wirtschaft erwartet für 2027 eine Erholung mit Einschränkungen und ein langsameres Wachstum. Branchen wie Auto und Stahl bauen deutlich Stellen ab, und bei KI-Technologien gehört Deutschland nicht zur Spitze. Für Unternehmen verschärft sich die Frage, wie sie Produktivitätsgewinne durch KI erzielen, wenn starke Technologieanbieter im eigenen Land weitgehend fehlen."
+      },
+      "en": {
+        "title": "IW forecast: German economic growth to slow in 2027",
+        "summary": "The German Economic Institute expects a constrained recovery and slower growth in 2027. Industries such as automotive and steel are cutting jobs significantly, and Germany is not among the leaders in AI technology. For companies, the question of how to achieve productivity gains through AI becomes more pressing when strong domestic technology providers are largely absent."
+      },
+      "es": {
+        "title": "Previsión del IW: el crecimiento económico alemán se desacelerará en 2027",
+        "summary": "El Instituto de la Economía Alemana prevé para 2027 una recuperación limitada y un crecimiento más lento. Sectores como el automotriz y el siderúrgico recortan empleo de forma notable, y Alemania no figura entre los líderes en tecnologías de IA. Para las empresas se agudiza la pregunta de cómo lograr aumentos de productividad con IA cuando apenas existen proveedores tecnológicos fuertes en el propio país."
+      },
+      "published": "2026-12-05",
+      "url_is_article": true
+    },
+    {
+      "candidate": 1,
+      "category": "business",
+      "url": "https://t3n.de/news/wegen-ki-verdacht-fast-neun-von-zehn-arbeitgeber-haben-deshalb-schon-bewerbungen-abgelehnt-1777132/",
+      "source": "t3n",
+      "de": {
+        "title": "Fast neun von zehn Arbeitgebern lehnten Bewerbungen wegen KI-Verdacht ab",
+        "summary": "Fast neun von zehn Arbeitgebern haben bereits Bewerbungen abgelehnt, weil sie den Einsatz von KI vermuteten. Bewerbende und Personalverantwortliche begegnen sich mit gegenseitigem Misstrauen, was einen schwer zu durchbrechenden Kreislauf erzeugt. Unternehmen riskieren, geeignete Kandidat:innen auf Basis von Vermutungen auszuschliessen, und brauchen klare Regeln, welche KI-Nutzung im Bewerbungsprozess akzeptiert ist."
+      },
+      "en": {
+        "title": "Nearly nine in ten employers have rejected applications over suspected AI use",
+        "summary": "Nearly nine out of ten employers have already rejected job applications because they suspected AI had been used. Applicants and HR managers now approach each other with mutual distrust, creating a cycle that is hard to break. Companies risk excluding suitable candidates based on assumptions and need clear rules on which uses of AI are acceptable in the hiring process."
+      },
+      "es": {
+        "title": "Casi nueve de cada diez empleadores rechazaron candidaturas por sospecha de uso de IA",
+        "summary": "Casi nueve de cada diez empleadores ya han rechazado candidaturas porque sospechaban que se había usado IA. Candidatos y responsables de recursos humanos se tratan con desconfianza mutua, lo que genera un círculo difícil de romper. Las empresas corren el riesgo de excluir a personas idóneas por meras suposiciones y necesitan reglas claras sobre qué uso de la IA es aceptable en la selección."
+      },
+      "published": "2026-12-05",
+      "url_is_article": true
+    }
+  ],
+  "podcast": {
+    "de": {
+      "script": "Was ist ein Chipkonzern wert, wenn der Kongress seinem Chef nicht mehr glaubt? Diese Frage stand diese Woche über Nvidia, und sie reicht weit über ein einzelnes Unternehmen hinaus. Senatorinnen und Senatoren beider Parteien haben Jensen Huang zu Chipschmuggel nach China, zu seiner Nähe zu Donald Trump und zu einer Affäre mit einer früheren Megaspeed-Managerin befragt. Die Anhörung sollte beruhigen. Sie hat das Gegenteil bewirkt.\n\nWenige Tage später erreichte die Unruhe die Finanzabteilung. Nvidia verschiebt seinen Quartalsbericht, weil geprüft wird, ob Lieferungen in Taiwan gegen US-Exportauflagen verstossen haben. Der Konzern nutzt eine Nachfrist von fünf Tagen. Für ein Unternehmen, auf dessen Chips ein grosser Teil der weltweiten KI-Infrastruktur läuft, ist das keine Formalie, denn Governance wird damit zum Lieferkettenrisiko.\n\nDie These dieser Woche lautet: Der Engpass der KI-Branche ist nicht nur Rechenleistung, sondern überprüfbares Vertrauen. Ein Beispiel liefert OpenAI. Das Unternehmen hat Apollo Research beauftragt, seine Modelle extern zu prüfen. Der Forschungsleiter deutet nun an, dass ein Zugang, wie ihn Mitarbeitende haben, nicht gewährt wurde. Eine Prüfung, deren Umfang der Geprüfte festlegt, sagt vor allem etwas über den Geprüften aus.\n\nAuch staatliche Stellen werden aktiv. Die NSA hat OpenAI und Anthropic offenbar gebeten, Forschung an Kryptografie zu pausieren. Aus Grossbritannien heisst es ebenfalls, KI-Labore hätten eine für Verschlüsselung relevante Entdeckung gemacht. Bestätigt ist wenig, doch Sicherheitsbehörden behandeln KI-Labore inzwischen als Akteure, deren Ergebnisse die Grundlagen digitaler Infrastruktur berühren. Für Unternehmen gehört die Frage, wie schnell sich die eigene Verschlüsselung austauschen liesse, damit auf die Agenda, bevor sie dringend wird.\n\nUnd das Geld? Der annualisierte Umsatz von OpenAI soll bei rund fünfzig Milliarden Dollar liegen, im Quartal hat er kaum zugelegt. Das Unternehmen verweist auf ein Abrechnungsproblem bei zwei neuen Modellen und auf Werbeeinnahmen, die sich verbessern könnten. Am anderen Ende der Lieferkette investiert TSMC weitere hundert Milliarden Dollar in sein Werk in Arizona. Die Nachfrage nach Chips bleibt hoch, während die Erlöse auf der Anwendungsseite weniger geradlinig wachsen als erhofft.\n\nDazu passt eine nüchterne Beobachtung aus der Debatte über autonome KI-Agenten. Das grösste Hindernis für ihre unkontrollierte Ausbreitung ist womöglich, Rechenleistung zu finden und zu bezahlen. Die Maschinenrevolution scheitert vorerst also an der Kreditkartenfreigabe. Das ist beruhigend und ernüchternd zugleich, denn es zeigt, dass Kosten und Zugang zu Infrastruktur die wirksamsten Steuerungshebel sind.\n\nWo Vertrauen knapp wird, entsteht ein Markt dafür. Das europäische Sicherheits-Startup Aikido hat seine Bewertung auf vier Milliarden Dollar vervierfacht, der Umsatz wuchs in zehn Monaten um vierhundert Prozent auf rund hundert Millionen Dollar. Gleichzeitig erwartet das Institut der deutschen Wirtschaft für zweitausendsiebenundzwanzig ein langsameres Wachstum, und bei KI-Technologien gehört Deutschland nicht zur Spitze. Europa kann also Sicherheit verkaufen, die Basistechnologie kauft es weiterhin ein.\n\nDas Vertrauensproblem reicht bis in die Personalabteilung. Fast neun von zehn Arbeitgebern haben bereits Bewerbungen abgelehnt, weil sie KI dahinter vermuteten. Bewerbende misstrauen den Systemen der Unternehmen, Unternehmen misstrauen den Texten der Bewerbenden. Am Ende prüfen Maschinen, ob Maschinen geschrieben haben, und gewonnen hat niemand etwas.\n\nOb Chipkonzern, Modellanbieter oder Personalabteilung: Leistung allein überzeugt nicht mehr, entscheidend ist, was sich unabhängig überprüfen lässt.",
+      "audio": "audio/2026-12-05/podcast-de.mp3",
+      "duration_sec": 162,
+      "voice": {
+        "name": "Ceecee - Friendly",
+        "voice_id": "bc5d389d33a140c89e50e9b75fde5303",
+        "language": "Multilingual"
+      },
+      "speed": 1.4,
+      "engine": "HeyGen v3"
+    },
+    "en": {
+      "script": "What is a chipmaker worth when Congress no longer believes its CEO? That question hung over Nvidia this week, and it reaches far beyond a single company. Senators from both parties questioned Jensen Huang about chip smuggling to China, his relationship with Donald Trump and an affair with a former Megaspeed executive. The hearing was supposed to calm things down. It did the opposite.\n\nA few days later, the turmoil reached the finance department. Nvidia has delayed its quarterly report while it examines whether shipments in Taiwan violated US export controls. The company is using a five-day grace period. For a firm whose chips power a large share of the world's AI infrastructure, this is no technicality. Governance has become a supply chain risk.\n\nThe thesis of the week is simple: the bottleneck in AI is not only computing power, but verifiable trust. OpenAI offers a case in point. The company hired Apollo Research to evaluate its models externally. Now the research lead suggests that employee-like access was never granted. An audit whose scope is set by the audited party mostly tells you something about the audited party.\n\nGovernments are stepping in as well. The NSA has reportedly asked OpenAI and Anthropic to pause research on cryptography. Sources in the United Kingdom also say AI labs have made a discovery relevant to encryption. Little has been confirmed, but security agencies now treat AI labs as actors whose results touch the foundations of digital infrastructure. For businesses, the question of how quickly they could replace their own encryption belongs on the agenda before it becomes urgent.\n\nAnd the money? OpenAI's annualized revenue is reported at around fifty billion dollars, with almost no growth over the quarter. The company points to a billing issue with two new models and to advertising revenue that may be improving. At the other end of the supply chain, TSMC is putting another one hundred billion dollars into its Arizona factory. Demand for chips remains strong, while revenue on the application side grows less smoothly than hoped.\n\nThat fits a sober observation from the debate about autonomous AI agents. The biggest obstacle to their unchecked spread may simply be finding and paying for compute. The machine uprising, it seems, is currently held up by a declined credit card. That is reassuring and sobering at once, because it shows that cost and access to infrastructure are the most effective levers of control.\n\nWhere trust becomes scarce, a market for it emerges. European security startup Aikido has quadrupled its valuation to four billion dollars, with revenue up four hundred percent in ten months to about one hundred million dollars. At the same time, the German Economic Institute expects slower growth in twenty twenty-seven, and Germany is not among the leaders in AI technology. Europe can sell security, but it still buys the underlying technology.\n\nThe trust problem extends all the way into human resources. Nearly nine out of ten employers have already rejected applications because they suspected AI had written them. Applicants distrust corporate systems, and companies distrust applicants' texts. In the end, machines check whether machines did the writing, and nobody saves any time.\n\nWhether chipmaker, model provider or HR department: performance alone no longer convinces, what counts is what can be independently verified.",
+      "audio": "audio/2026-12-05/podcast-en.mp3",
+      "duration_sec": 149,
+      "voice": {
+        "name": "Ceecee - Friendly",
+        "voice_id": "bc5d389d33a140c89e50e9b75fde5303",
+        "language": "Multilingual"
+      },
+      "speed": 1.4,
+      "engine": "HeyGen v3"
+    },
+    "es": {
+      "script": "¿Cuánto vale un fabricante de chips cuando el Congreso ya no le cree a su director ejecutivo? Esa pregunta pesó esta semana sobre Nvidia y va mucho más allá de una sola empresa. Senadores de ambos partidos interrogaron a Jensen Huang sobre el contrabando de chips hacia China, su relación con Donald Trump y un romance con una exejecutiva de Megaspeed. La audiencia debía tranquilizar. Consiguió lo contrario.\n\nPocos días después, la inquietud llegó al departamento financiero. Nvidia retrasó su informe trimestral mientras investiga si envíos en Taiwán incumplieron las restricciones de exportación de Estados Unidos. La empresa recurre a un plazo adicional de cinco días. Para una compañía cuyos chips sostienen buena parte de la infraestructura mundial de IA, esto no es un simple trámite. La gobernanza se ha convertido en un riesgo para la cadena de suministro.\n\nLa tesis de la semana es clara: el cuello de botella de la IA no es solo la capacidad de cómputo, sino la confianza verificable. OpenAI ofrece un ejemplo. La empresa contrató a Apollo Research para evaluar externamente sus modelos. Ahora, su director de investigación sugiere que no se concedió un acceso equiparable al de los empleados. Una auditoría cuyo alcance define el auditado dice sobre todo algo del auditado.\n\nLos Estados también intervienen. La NSA habría pedido a OpenAI y Anthropic que pausen su investigación sobre criptografía. Desde el Reino Unido se afirma igualmente que laboratorios de IA hicieron un descubrimiento relevante para el cifrado. Hay poco confirmado, pero las agencias de seguridad ya tratan a los laboratorios de IA como actores cuyos resultados afectan a los cimientos de la infraestructura digital. Para las empresas, la pregunta de cuán rápido podrían sustituir su propio cifrado debe entrar en la agenda antes de volverse urgente.\n\n¿Y el dinero? Los ingresos anualizados de OpenAI rondarían los cincuenta mil millones de dólares, casi sin crecimiento en el trimestre. La empresa menciona un problema de facturación con dos modelos nuevos y unos ingresos publicitarios que podrían mejorar. En el otro extremo de la cadena, TSMC invierte otros cien mil millones de dólares en su fábrica de Arizona. La demanda de chips sigue alta, mientras los ingresos de las aplicaciones crecen de forma menos lineal de lo esperado.\n\nEncaja aquí una observación sobria del debate sobre los agentes autónomos de IA. El mayor obstáculo para su expansión descontrolada podría ser, sencillamente, encontrar y pagar capacidad de cómputo. La rebelión de las máquinas, por ahora, se detiene ante una tarjeta de crédito rechazada. Es tranquilizador y aleccionador a la vez, porque muestra que el costo y el acceso a la infraestructura son las palancas de control más eficaces.\n\nDonde la confianza escasea, surge un mercado para ella. La startup europea de seguridad Aikido cuadruplicó su valoración hasta cuatro mil millones de dólares, con ingresos que crecieron un cuatrocientos por ciento en diez meses, hasta unos cien millones. Al mismo tiempo, el Instituto de la Economía Alemana prevé un crecimiento más lento para dos mil veintisiete, y Alemania no figura entre los líderes en tecnologías de IA. Europa sabe vender seguridad, pero sigue comprando la tecnología de base.\n\nEl problema de confianza llega hasta recursos humanos. Casi nueve de cada diez empleadores ya rechazaron candidaturas porque sospechaban que las había escrito una IA. Los candidatos desconfían de los sistemas de las empresas, y las empresas desconfían de los textos de los candidatos. Al final, las máquinas comprueban si escribieron las máquinas, y nadie gana tiempo.\n\nYa sea un fabricante de chips, un proveedor de modelos o un departamento de personal: el rendimiento por sí solo ya no convence, lo que cuenta es lo que puede verificarse de forma independiente.",
+      "audio": "audio/2026-12-05/podcast-es.mp3",
+      "duration_sec": 168,
+      "voice": {
+        "name": "Ceecee - Friendly",
+        "voice_id": "bc5d389d33a140c89e50e9b75fde5303",
+        "language": "Multilingual"
+      },
+      "speed": 1.4,
+      "engine": "HeyGen v3"
+    }
+  },
+  "model": "claude-sonnet-5-5",
+  "link_check": {
+    "checked_at": "2026-12-05",
+    "results": [
+      {
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+      },
+      {
+        "url": "https://www.handelsblatt.com/technik/ki/tech-nvidia-verschiebt-quartalsbericht-wegen-untersuchung-gegen-chef-huang/100275248.html",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://www.handelsblatt.com/technik/ki/tech-nvidia-verschiebt-quartalsbericht-wegen-untersuchung-gegen-chef-huang/100275248.html"
+      },
+      {
+        "url": "https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html"
+      },
+      {
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+      },
+      {
+        "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+      },
+      {
+        "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+      },
+      {
+        "url": "https://www.heise.de/news/KI-bei-Apple-FileMaker-mit-Coding-Agenten-Online-Laden-mit-Agenten-Shopping-11547053.html",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://www.heise.de/news/KI-bei-Apple-FileMaker-mit-Coding-Agenten-Online-Laden-mit-Agenten-Shopping-11547053.html"
+      },
+      {
+        "url": "https://t3n.de/news/crowdgpt-ki-training-private-gpus-1776439",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://t3n.de/news/crowdgpt-ki-training-private-gpus-1776439/"
+      },
+      {
+        "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+      },
+      {
+        "url": "https://t3n.de/news/sicherheitspruefung-bei-openai-verwehrt-das-ki-labor-externen-gutachtern-den-zugriff-1777120",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://t3n.de/news/sicherheitspruefung-bei-openai-verwehrt-das-ki-labor-externen-gutachtern-den-zugriff-1777120/"
+      },
+      {
+        "url": "https://www.heise.de/news/EU-Kids-Act-Irischer-Kompromiss-plant-naechtliche-Sperre-fuer-Jugendliche-11550128.html",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://www.heise.de/news/EU-Kids-Act-Irischer-Kompromiss-plant-naechtliche-Sperre-fuer-Jugendliche-11550128.html"
+      },
+      {
+        "url": "https://t3n.de/news/tracker-ki-modelle-regeln-1776423",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://t3n.de/news/tracker-ki-modelle-regeln-1776423/"
+      },
+      {
+        "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+      },
+      {
+        "url": "https://www.handelsblatt.com/politik/deutschland/erholung-mit-einschraenkungen-iw-prognose-wirtschaftswachstum-verlangsamt-sich-2027/100275275.html",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://www.handelsblatt.com/politik/deutschland/erholung-mit-einschraenkungen-iw-prognose-wirtschaftswachstum-verlangsamt-sich-2027/100275275.html"
+      },
+      {
+        "url": "https://t3n.de/news/wegen-ki-verdacht-fast-neun-von-zehn-arbeitgeber-haben-deshalb-schon-bewerbungen-abgelehnt-1777132",
+        "ok": true,
+        "status": [
+          200,
+          200
+        ],
+        "final_url": "https://t3n.de/news/wegen-ki-verdacht-fast-neun-von-zehn-arbeitgeber-haben-deshalb-schon-bewerbungen-abgelehnt-1777132/"
+      }
+    ],
+    "visible_items": 15
+  },
+  "reports": {
+    "audio": "## Audio (2026-12-05)\nSprechgeschwindigkeit: 1.4 (HeyGen speed-Parameter)\n- de: konfigurierte Stimme Ceecee - Friendly (bc5d389d33a140c89e50e9b75fde5303)\n- de: 3 Chunks, Dauer 162 s, Datei podcast-de.mp3\n- en: konfigurierte Stimme Ceecee - Friendly (bc5d389d33a140c89e50e9b75fde5303)\n- en: 3 Chunks, Dauer 149 s, Datei podcast-en.mp3\n- es: konfigurierte Stimme Ceecee - Friendly (bc5d389d33a140c89e50e9b75fde5303)\n- es: 3 Chunks, Dauer 168 s, Datei podcast-es.mp3"
+  }
+}
