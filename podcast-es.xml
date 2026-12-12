@@ -6,7 +6,10 @@
 <itunes:image href="https://news.fragroger.ai/assets/podcast-cover.png"/>
 <itunes:category text="Technology"/><itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
 <atom:link href="https://news.fragroger.ai/podcast-es.xml" rel="self" type="application/rss+xml"/>
-<item><title>KI Power Update 5 de diciembre de 2026</title>
+<item><title>KI Power Update 12 de diciembre de 2026</title>
+<link>https://news.fragroger.ai/es/archiv/2026-12-12/</link><guid isPermaLink="false">kipu-es-2026-12-12</guid><pubDate>Sat, 12 Dec 2026 05:00:00 +0000</pubDate>
+<description>¿Qué vale un nuevo modelo insignia cuando su fabricante incumple al mismo tiempo sus objetivos de ingresos? Esta semana OpenAI presentó GPT-6.3 Astra y lo promociona sobre todo por su menor coste por tarea. En esos mismos días se supo que la empresa habría incumplido en noviembre la mayoría de sus objetivos de ingresos. Juntas, ambas noticias dibujan un panorama muy distinto del relato de crecimie</description><enclosure url="https://news.fragroger.ai/audio/2026-12-12/podcast-es.mp3" length="2673310" type="audio/mpeg"/>
+<itunes:duration>2:47</itunes:duration><itunes:explicit>false</itunes:explicit></item><item><title>KI Power Update 5 de diciembre de 2026</title>
 <link>https://news.fragroger.ai/es/archiv/2026-12-05/</link><guid isPermaLink="false">kipu-es-2026-12-05</guid><pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
 <description>¿Cuánto vale un fabricante de chips cuando el Congreso ya no le cree a su director ejecutivo? Esa pregunta pesó esta semana sobre Nvidia y va mucho más allá de una sola empresa. Senadores de ambos partidos interrogaron a Jensen Huang sobre el contrabando de chips hacia China, su relación con Donald Trump y un romance con una exejecutiva de Megaspeed. La audiencia debía tranquilizar. Consiguió lo c</description><enclosure url="https://news.fragroger.ai/audio/2026-12-05/podcast-es.mp3" length="2692536" type="audio/mpeg"/>
 <itunes:duration>2:48</itunes:duration><itunes:explicit>false</itunes:explicit></item><item><title>KI Power Update 28 de noviembre de 2026</title>

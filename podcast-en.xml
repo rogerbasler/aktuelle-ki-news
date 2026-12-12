@@ -6,7 +6,10 @@
 <itunes:image href="https://news.fragroger.ai/assets/podcast-cover.png"/>
 <itunes:category text="Technology"/><itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
 <atom:link href="https://news.fragroger.ai/podcast-en.xml" rel="self" type="application/rss+xml"/>
-<item><title>KI Power Update 5 December 2026</title>
+<item><title>KI Power Update 12 December 2026</title>
+<link>https://news.fragroger.ai/en/archiv/2026-12-12/</link><guid isPermaLink="false">kipu-en-2026-12-12</guid><pubDate>Sat, 12 Dec 2026 05:00:00 +0000</pubDate>
+<description>What is a new flagship model worth when its maker is missing its revenue targets at the same time? This week OpenAI introduced GPT-6.3 Astra and is promoting it mainly on a lower cost per task. In the same days, reports emerged that the company missed most of its revenue targets in November. Taken together, these two developments paint a picture quite different from the growth story of recent year</description><enclosure url="https://news.fragroger.ai/audio/2026-12-12/podcast-en.mp3" length="2421698" type="audio/mpeg"/>
+<itunes:duration>2:31</itunes:duration><itunes:explicit>false</itunes:explicit></item><item><title>KI Power Update 5 December 2026</title>
 <link>https://news.fragroger.ai/en/archiv/2026-12-05/</link><guid isPermaLink="false">kipu-en-2026-12-05</guid><pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
 <description>What is a chipmaker worth when Congress no longer believes its CEO? That question hung over Nvidia this week, and it reaches far beyond a single company. Senators from both parties questioned Jensen Huang about chip smuggling to China, his relationship with Donald Trump and an affair with a former Megaspeed executive. The hearing was supposed to calm things down. It did the opposite.
 
