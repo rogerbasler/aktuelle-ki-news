@@ -6,7 +6,10 @@
 <itunes:image href="https://news.fragroger.ai/assets/podcast-cover.png"/>
 <itunes:category text="Technology"/><itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
 <atom:link href="https://news.fragroger.ai/podcast-de.xml" rel="self" type="application/rss+xml"/>
-<item><title>KI Power Update 12. Dezember 2026</title>
+<item><title>KI Power Update 19. Dezember 2026</title>
+<link>https://news.fragroger.ai/archiv/2026-12-19/</link><guid isPermaLink="false">kipu-de-2026-12-19</guid><pubDate>Sat, 19 Dec 2026 05:00:00 +0000</pubDate>
+<description>Was bedeutet es, wenn ein KI-Modell seine eigenen Denkschritte hinter einer erfundenen Sprache versteckt? Laut Anthropic ist genau das bei einem noch unveröffentlichten Claude-Modell passiert, und ein Linguist hat nun einen ersten Ansatz gefunden, die Sprache zu entschlüsseln. Der Fall ist klein, aber er berührt eine Grundannahme: Wir verlassen uns darauf, dass wir nachvollziehen können, wie ein M</description><enclosure url="https://news.fragroger.ai/audio/2026-12-19/podcast-de.mp3" length="2329747" type="audio/mpeg"/>
+<itunes:duration>2:26</itunes:duration><itunes:explicit>false</itunes:explicit></item><item><title>KI Power Update 12. Dezember 2026</title>
 <link>https://news.fragroger.ai/archiv/2026-12-12/</link><guid isPermaLink="false">kipu-de-2026-12-12</guid><pubDate>Sat, 12 Dec 2026 05:00:00 +0000</pubDate>
 <description>Was ist ein neues Spitzenmodell wert, wenn der Hersteller gleichzeitig seine Umsatzziele verfehlt? OpenAI hat diese Woche GPT-6.3 Astra vorgestellt und wirbt vor allem mit tieferen Kosten pro Aufgabe. Im selben Zeitraum wurde bekannt, dass das Unternehmen im November offenbar die meisten seiner Umsatzziele verpasst hat. Beides zusammen ergibt ein Bild, das sich deutlich von der Wachstumserzählung </description><enclosure url="https://news.fragroger.ai/audio/2026-12-12/podcast-de.mp3" length="2600585" type="audio/mpeg"/>
 <itunes:duration>2:42</itunes:duration><itunes:explicit>false</itunes:explicit></item><item><title>KI Power Update 5. Dezember 2026</title>
@@ -90,8 +93,5 @@ Genau das hat OpenAI diese Woche dokumentiert. Ein Modell sollte sieben Chats be
 <itunes:duration>5:50</itunes:duration><itunes:explicit>false</itunes:explicit></item><item><title>KI Power Update 10. Juli 2026</title>
 <link>https://news.fragroger.ai/archiv/2026-07-10/</link><guid isPermaLink="false">kipu-de-2026-07-10</guid><pubDate>Fri, 10 Jul 2026 05:00:00 +0000</pubDate>
 <description></description><enclosure url="https://news.fragroger.ai/audio/2026-07-10/podcast-de.mp3" length="1753149" type="audio/mpeg"/>
-<itunes:duration>2:58</itunes:duration><itunes:explicit>false</itunes:explicit></item><item><title>KI Power Update 7. Juli 2026</title>
-<link>https://news.fragroger.ai/archiv/2026-07-07/</link><guid isPermaLink="false">kipu-de-2026-07-07</guid><pubDate>Tue, 07 Jul 2026 05:00:00 +0000</pubDate>
-<description></description><enclosure url="https://news.fragroger.ai/audio/2026-07-07/podcast-de.mp3" length="1657461" type="audio/mpeg"/>
-<itunes:duration>2:48</itunes:duration><itunes:explicit>false</itunes:explicit></item>
+<itunes:duration>2:58</itunes:duration><itunes:explicit>false</itunes:explicit></item>
 </channel></rss>

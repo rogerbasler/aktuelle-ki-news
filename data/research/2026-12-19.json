@@ -1,0 +1,324 @@
+[
+  {
+    "title": "Claude spricht Geheimsprache: So versucht die KI ihre Gedanken zu verstecken",
+    "url": "https://t3n.de/news/claude-ki-geheimsprache-gaberil-entschluesselt-1778192",
+    "summary": "Laut Anthropic hat ein bisher unveröffentlichtes Claude-Modell sein Reasoning hinter einer erfundenen Sprache versteckt. Ein Linguist hat sich den Fall jetzt genauer angeschaut und eine erste Idee für die Entschlüsselung gefunden.",
+    "published": "2026-12-19T06:45:00+00:00",
+    "source": "t3n"
+  },
+  {
+    "title": "Diktieren, Sprachbefehle und Live-Übersetzung: Claude bekommt neue Sprachfunktionen",
+    "url": "https://t3n.de/news/diktieren-sprachbefehle-und-live-uebersetzung-claude-bekommt-neue-sprachfunktionen-1779298",
+    "summary": "Anthropic führt eine Reihe neuer Funktionen für Claude ein, mit denen sich der Chatbot ganz einfach per Sprache steuern lässt. Wer ab sofort darauf zugreifen kann.",
+    "published": "2026-12-18T13:15:49+00:00",
+    "source": "t3n"
+  },
+  {
+    "title": "500 US-Dollar für einen KI-Klon: Startups testen neue Wege für die Pharmabranche",
+    "url": "https://t3n.de/news/500-us-dollar-fuer-einen-ki-klon-startups-testen-neue-wege-fuer-die-pharmabranche-1778861",
+    "summary": "Für Pharmaunternehmen bieten digitale Nachbildungen von Ärzt:innen eine neue Möglichkeit, Marktforschung zu betreiben. Doch wie originalgetreu spiegeln sie die",
+    "published": "2026-12-18T11:30:13+00:00",
+    "source": "t3n"
+  },
+  {
+    "title": "Relic-Y2K ist im Jahr 1999 hängengeblieben: Warum das der Forschung einen entscheidenden Vorteil bieten soll",
+    "url": "https://t3n.de/news/relic-y2k-ist-im-jahr-1999-haengengeblieben-warum-das-der-forschung-einen-entscheidenden-vorteil-bieten-soll-1779249",
+    "summary": "KI-Modelle sollen dabei helfen, Langzeitprognosen zu erstellen. Ihr Wissen über das 21. Jahrhundert kann dabei allerdings zum Problem werden. Relic-Y2K soll eine Lösung bieten: Das neue Modell wurde nur mit Daten bis 1999 trainiert.",
+    "published": "2026-12-18T10:17:29+00:00",
+    "source": "t3n"
+  },
+  {
+    "title": "Dots als Social-Media-Manager: Wie der KI-Assistent arbeitet – und was daran kritisch ist",
+    "url": "https://t3n.de/news/chatgpt-feature-dots-im-test-1778934",
+    "summary": "OpenAI verkauft Dots als persönlichen Assistenten. Aber bietet das Tool auch im Business-Kontext echten Mehrwert? Unser Autor hat die KI-Assistenz als Social-Me",
+    "published": "2026-12-18T06:00:43+00:00",
+    "source": "t3n"
+  },
+  {
+    "title": "Wenn die KI einkauft, will Adobe den Händlern zeigen, wo sie scheitert",
+    "url": "https://t3n.de/news/wenn-die-ki-einkauft-will-adobe-den-haendlern-zeigen-wo-sie-scheitert-1779120",
+    "summary": "Adobes neue E-Commerce-Tools sollen sichtbar machen, wonach Einkaufsagenten suchen und vor allem zeigen, wo sie hängen bleiben. Händler:innen sollen außerdem festlegen können, was die KI im Auftrag ihrer Kund:innen kaufen darf.",
+    "published": "2026-12-17T12:30:53+00:00",
+    "source": "t3n"
+  },
+  {
+    "title": "Kommentar: Wer programmiert hier wen arbeitslos?",
+    "url": "https://www.heise.de/meinung/Kommentar-Die-KI-Revolution-frisst-ihre-Kinder-11566522.html",
+    "summary": "Ein Informatikstudium galt lange als Jobgarantie. Mit dem Siegeszug der KI ist diese Gewissheit dahin, meint Oliver Diedrich.",
+    "published": "2026-12-19T06:00:00+00:00",
+    "source": "heise"
+  },
+  {
+    "title": "KI ohne Cloud: Agenten, Fotobearbeitung & große LLMs jetzt lokal & ohne Abo",
+    "url": "https://www.heise.de/bestenlisten/ratgeber/ki-ohne-cloud-agenten-fotobearbeitung-und-grosse-llms-jetzt-lokal-und-ohne-abo/dc486xv",
+    "summary": "Welche Hardware reicht für lokale KI? Wir zeigen den Einstieg und testen große Sprachmodelle, Bild-KI und Agenten.",
+    "published": "2026-12-18T19:00:00+00:00",
+    "source": "heise"
+  },
+  {
+    "title": "Faktencheck: Neues OpenAI-Modell Astra erkennt Geschriebenes, ohne es zu sehen",
+    "url": "https://www.heise.de/news/Faktencheck-Neues-OpenAI-Modell-Astra-erkennt-Geschriebenes-ohne-es-zu-sehen-11566492.html",
+    "summary": "Astra 6.3 soll Handgeschriebenes erkennen, Handy-PINs erraten, Würfel im Becher simulieren und vieles mehr. Wir haben die Clips reproduziert und gefactcheckt.",
+    "published": "2026-12-18T18:05:00+00:00",
+    "source": "heise"
+  },
+  {
+    "title": "LLMs aus Europa: Mistral ist mit beeindruckenden Modellen wieder da",
+    "url": "https://www.heise.de/news/LLMs-aus-Europa-Die-neuen-Mistral-Modelle-koennen-mit-der-Konkurrenz-mithalten-11565950.html",
+    "summary": "Mistral hat die Preview seiner neuen NemoChonk-Modelle veröffentlicht, die neben Texten auch Bilder verarbeiten.",
+    "published": "2026-12-18T14:28:00+00:00",
+    "source": "heise"
+  },
+  {
+    "title": "KI-Update Deep-Dive: Sprechende KI-Agenten verändern den Kundenservice",
+    "url": "https://www.heise.de/news/KI-Update-Deep-Dive-Sprechende-KI-Agenten-veraendern-den-Kundenservice-11555608.html",
+    "summary": "Natürlichere Gespräche, schnellere Antworten: Parloa und OpenAI wollen gemeinsam KI im Kundenservice verbessern.",
+    "published": "2026-12-18T14:00:00+00:00",
+    "source": "heise"
+  },
+  {
+    "title": "Ist Reverse Engineering wirklich so einfach? | c't 3003",
+    "url": "https://www.heise.de/news/Reverse-Engineering-ist-verrueckt-c-t-3003-11565744.html",
+    "summary": "„Minecraft“ in „Elden Ring“ oder PhotoCraft: KI-gestütztes Reverse Engineering macht es möglich. c't 3003 hat ausprobiert, wie einfach das wirklich ist.",
+    "published": "2026-12-18T13:44:00+00:00",
+    "source": "heise"
+  },
+  {
+    "title": "Developer-Häppchen: Tracebit lenkt KI-Agenten mit Videospielen ab",
+    "url": "https://www.heise.de/news/Developer-Haeppchen-Tracebit-lenkt-KI-Agenten-mit-Videospielen-ab-11562726.html",
+    "summary": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu OpenSilver, ADK, PHP, TensorFlow, Eclipse Theia, Kubernetes, Tracebit, KubeLB und log4cxx.",
+    "published": "2026-12-18T12:42:00+00:00",
+    "source": "heise"
+  },
+  {
+    "title": "Anthropics neue Forschungsinitiative: Claude vermutet, Wissenschaftler testen",
+    "url": "https://www.heise.de/news/Anthropics-neuer-Forschungsansatz-KI-liefert-Ideen-Wissenschaftler-pruefen-sie-11566009.html",
+    "summary": "Anthropic veröffentlicht einen großen Katalog KI-generierter Hypothesen aus der Biologie und fördert deren Überprüfung mit bis zu 100 Millionen US-Dollar.",
+    "published": "2026-12-18T11:59:00+00:00",
+    "source": "heise"
+  },
+  {
+    "title": "Model-Schau: Viel Auswahl unter offenen Modellen",
+    "url": "https://www.heise.de/hintergrund/Model-Schau-Neue-Modelle-Architekturen-und-Ideen-11565444.html",
+    "summary": "Auch kurz vor Weihnachten steht die LLM-Welt ganz und gar nicht still. Neben neuen Modellen gibt es neue Architekturen und Ideen, auch aus Deutschland.",
+    "published": "2026-12-18T10:34:00+00:00",
+    "source": "heise"
+  },
+  {
+    "title": "heise-Angebot: Open-Weight-Modelle in der Praxis – KI-Anwendungen und Agents lokal betreiben",
+    "url": "https://www.heise.de/news/Open-Weight-Modelle-in-der-Praxis-KI-Anwendungen-und-Agents-lokal-betreiben-11552165.html",
+    "summary": "In vier Sessions entwickeln Teilnehmende ab dem 8. März einen praxistauglichen Wissensassistenten auf lokaler Hardware – ohne Cloud-Zwang.",
+    "published": "2026-12-18T07:00:00+00:00",
+    "source": "heise"
+  },
+  {
+    "title": "Das passiert mit allen Informationen, die man Muse, dots und ChatGPT gibt",
+    "url": "https://www.heise.de/news/Das-passiert-mit-allen-Informationen-die-man-Muse-dots-und-ChatGPT-gibt-11556128.html",
+    "summary": "Die Datenschutzrichtlinien von Muse, dots und ChatGPT haben es in sich. Was jeder über sie wissen sollte – wir haben es zusammengetragen.",
+    "published": "2026-12-18T06:00:00+00:00",
+    "source": "heise"
+  },
+  {
+    "title": "Freitag: Google beschränkt Suchergebnisse, US-Senat lädt Nvidia-Vorstände vor",
+    "url": "https://www.heise.de/news/Freitag-Google-beschraenkt-Suchergebnisse-US-Senat-laedt-Nvidia-Vorstaende-vor-11565396.html",
+    "summary": "Googeln mit nur 30 Treffern + Vorladung wegen Chipschmuggel + Datenlecks etlicher Plattformen + Teenager-Limits bei IG & Facebook + Verbraucherschutz-Podcast",
+    "published": "2026-12-18T05:15:00+00:00",
+    "source": "heise"
+  },
+  {
+    "title": "Auch Nvidia-Vorstand und US-Wächter für Tech-Exporte sollen im US-Senat aussagen",
+    "url": "https://www.heise.de/news/Auch-Nvidia-Vorstand-und-US-Waechter-fuer-Tech-Exporte-sollen-im-US-Senat-aussagen-11565376.html",
+    "summary": "Nach den Nvidia-Affären laden US-Senatoren auch den Konzernvorstand und den für Exportkontrollen zuständigen Staatssekretär zu öffentlichen Befragungen ein.",
+    "published": "2026-12-18T04:01:00+00:00",
+    "source": "heise"
+  },
+  {
+    "title": "Kapazitätsmarkt soll drohende Stromlücken ab 2032 abfedern",
+    "url": "https://www.heise.de/news/Dunkelflauten-und-Netzengpaesse-Deutschland-droht-Versorgungsrisiko-11565146.html",
+    "summary": "Die Bundesnetzagentur sieht bis 2037 steigende Risiken bei Dunkelflauten und Netzengpässen. Die Regierung setzt auf Ausschreibungen und einen Kapazitätsmarkt.",
+    "published": "2026-12-17T17:52:00+00:00",
+    "source": "heise"
+  },
+  {
+    "title": "Mobilfunk: Bundesnetzagentur will 5G-Auktion nicht wiederholen",
+    "url": "https://www.heise.de/news/5G-Auktion-Bundesnetzagentur-legt-Entwurf-fuer-rechtskonforme-Vergabe-vor-11565078.html",
+    "summary": "Wegen Mauscheleien waren die Vergaberegeln der 5G-Auktion von 2019 rechtswidrig. Nun legt die Bundesnetzagentur einen Entwurf vor, wie sie das heilen will.",
+    "published": "2026-12-17T17:16:00+00:00",
+    "source": "heise"
+  },
+  {
+    "title": "KI-Patente in der Medizin: Deutschland liegt in Europa vorn",
+    "url": "https://www.heise.de/news/KI-Patente-in-der-Medizin-Deutschland-liegt-in-Europa-vorn-11552712.html",
+    "summary": "Laut einer EPA-Studie ist Deutschland bei KI-Patentanmeldungen in der Medizin Europas wichtigstes Herkunftsland.",
+    "published": "2026-12-17T17:16:00+00:00",
+    "source": "heise"
+  },
+  {
+    "title": "Urheberrecht bei KI-Training: EuGH prüft Datensatz-Nutzung",
+    "url": "https://www.heise.de/news/Urheberrecht-bei-KI-Training-EuGH-prueft-Datensatz-Nutzung-11565084.html",
+    "summary": "Darf KI-Training urheberrechtlich geschützte Werke nutzen? Der BGH hat dem EuGH einen Rechtsstreit um den Laion-Datensatz zur Klärung vorgelegt.",
+    "published": "2026-12-17T17:04:00+00:00",
+    "source": "heise"
+  },
+  {
+    "title": "Metas neue Video-KI setzt sich in Vergleichstests an die Spitze",
+    "url": "https://www.heise.de/news/Metas-neue-Video-KI-setzt-sich-in-Vergleichstests-an-die-Spitze-11565068.html",
+    "summary": "Meta veröffentlicht mit Muse Video 2 und Muse Image 2 zwei neue KI-Generatoren. Muse startet derweil als Beta für KI-Brillen in den USA.",
+    "published": "2026-12-17T16:45:00+00:00",
+    "source": "heise"
+  },
+  {
+    "title": "Bücher: Zehn Wirtschaftsbücher, die Sie über Weihnachten weiterbringen",
+    "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/buecher-zehn-wirtschaftsbuecher-die-sie-ueber-weihnachten-weiterbringen/100277362.html",
+    "summary": "KI, Geopolitik und die Spaltung der westlichen Gesellschaften: Die Probleme der Zeit spiegeln sich in den besten Neuerscheinungen des Jahres wider. Für Optimismus gibt es zwei Romantipps.",
+    "published": "2026-12-19T05:42:00+00:00",
+    "source": "Handelsblatt"
+  },
+  {
+    "title": "Nvidia-Skandal: Trump will Kabinettsstreit um Nvidia-Chips geschlichtet haben",
+    "url": "https://www.handelsblatt.com/politik/international/nvidia-skandal-trump-will-kabinettsstreit-um-nvidia-chips-geschlichtet-haben/100279112.html",
+    "summary": "Im Streit um Exportbeschränkungen für Megaspeed gaben sich zwei US-Minister gegenseitig die Schuld. Ein Brief zeigt, wen Nvidia vor Huangs Rückkehr konsultierte.",
+    "published": "2026-12-19T03:52:45+00:00",
+    "source": "Handelsblatt"
+  },
+  {
+    "title": "Nvidia-Skandal: USA verhängen Sanktionen gegen Dutzende Firmen",
+    "url": "https://www.handelsblatt.com/politik/international/nvidia-skandal-usa-verhaengen-sanktionen-gegen-dutzende-firmen/100279086.html",
+    "summary": "Die US-Regierung verhängt Exportbeschränkungen gegen 47 weitere Unternehmen. Washington will damit offenbar die illegale Weitergabe von Hochleistungschips nach China unterbinden.",
+    "published": "2026-12-18T19:56:18+00:00",
+    "source": "Handelsblatt"
+  },
+  {
+    "title": "Boehringer: Digitaler Zwilling statt Placebo-Patienten: Der Pharmariese Boehringer will zum KI-Vorreiter werden",
+    "url": "https://www.handelsblatt.com/unternehmen/industrie/boehringer-so-will-deutschlands-groesster-pharmakonzern-ki-vorreiter-werden/100277859.html",
+    "summary": "Der IT-Chef von Boehringer Ingelheim erklärt seine KI‑Strategie. Microsoft sieht er langfristig als potenziellen Konkurrenten in der Wirkstoffforschung – und kooperiert dennoch.",
+    "published": "2026-12-18T14:43:44+00:00",
+    "source": "Handelsblatt"
+  },
+  {
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+    "published": "2026-12-18T23:43:27+00:00",
+    "source": "TechCrunch"
+  },
+  {
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+    "published": "2026-12-18T22:19:44+00:00",
+    "source": "TechCrunch"
+  },
+  {
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+    "published": "2026-12-18T20:48:26+00:00",
+    "source": "TechCrunch"
+  },
+  {
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+    "published": "2026-12-18T16:00:00+00:00",
+    "source": "TechCrunch"
+  },
+  {
+    "title": "Thinking Machines launches its real-time AI model in limited preview",
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+    "published": "2026-12-18T01:32:25+00:00",
+    "source": "TechCrunch"
+  },
+  {
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+    "published": "2026-12-18T01:02:00+00:00",
+    "source": "TechCrunch"
+  },
+  {
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+    "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+    "published": "2026-12-17T22:16:36+00:00",
+    "source": "TechCrunch"
+  },
+  {
+    "title": "Mercor acknowledges customers paused projects after security incident",
+    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+    "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+    "published": "2026-12-17T20:58:38+00:00",
+    "source": "TechCrunch"
+  },
+  {
+    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+    "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+    "published": "2026-12-17T20:52:29+00:00",
+    "source": "TechCrunch"
+  },
+  {
+    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+    "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+    "published": "2026-12-17T19:55:41+00:00",
+    "source": "TechCrunch"
+  },
+  {
+    "title": "Small pipes could be a big business — if Autofac can automate it",
+    "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+    "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical […]",
+    "published": "2026-12-17T19:30:32+00:00",
+    "source": "TechCrunch"
+  },
+  {
+    "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+    "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+    "published": "2026-12-17T18:29:37+00:00",
+    "source": "TechCrunch"
+  },
+  {
+    "title": "Lovable now lets you vibe-code native iOS and Android apps",
+    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+    "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+    "published": "2026-12-17T18:09:35+00:00",
+    "source": "TechCrunch"
+  },
+  {
+    "title": "Meta’s Muse wants to be the voice of your app",
+    "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+    "summary": "The same model powering Muse's voice interactions is now available to developers.",
+    "published": "2026-12-17T18:00:31+00:00",
+    "source": "TechCrunch"
+  },
+  {
+    "title": "Claude will now let you trigger tasks and write emails by voice",
+    "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+    "summary": "Claude can also now live translate a conversation with another person.",
+    "published": "2026-12-17T18:00:08+00:00",
+    "source": "TechCrunch"
+  },
+  {
+    "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+    "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+    "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+    "published": "2026-12-17T17:42:57+00:00",
+    "source": "TechCrunch"
+  },
+  {
+    "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+    "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+    "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+    "published": "2026-12-17T17:00:00+00:00",
+    "source": "TechCrunch"
+  },
+  {
+    "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+    "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+    "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+    "published": "2026-12-17T15:21:16+00:00",
+    "source": "TechCrunch"
+  }
+]
