@@ -101,7 +101,7 @@ def page(body, kw, feed=False):
     return f"""<!doctype html><html lang="de" class="{'feed' if feed else ''}"><head><meta charset="utf-8"><style>{CSS.replace('{fonts}', FONTS.as_uri())}</style></head>
 <body class="{'feed' if feed else ''}"><div class="tear top"></div><div class="brand"><span class="name">KI POWER UPDATE</span><span class="kw">KW {kw}</span></div>
 {body}
-<div class="tear bottom"></div><div class="foot"><span><b>#fragRoger</b> · news.fragroger.ai</span><span>mit ki-power.me</span></div></body></html>"""
+<div class="tear bottom"></div><div class="foot"><span>news.fragroger.ai</span><span>mit ki-power.me</span></div></body></html>"""
 
 
 def build_slides(ed, feed=False):
@@ -151,9 +151,7 @@ CAPTION = """KI Power Update, KW {kw}: die fünf Meldungen der Woche, die für U
 
 {lines}
 
-Alle {n} Meldungen und der 2-Minuten-Podcast: news.fragroger.ai (Link in Bio)
-
-#fragRoger"""
+Alle {n} Meldungen und der 2-Minuten-Podcast: news.fragroger.ai (Link in Bio)"""
 
 
 def caption(ed):
