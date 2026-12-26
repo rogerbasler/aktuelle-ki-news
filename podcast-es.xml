@@ -6,7 +6,12 @@
 <itunes:image href="https://news.fragroger.ai/assets/podcast-cover.png"/>
 <itunes:category text="Technology"/><itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
 <atom:link href="https://news.fragroger.ai/podcast-es.xml" rel="self" type="application/rss+xml"/>
-<item><title>KI Power Update 19 de diciembre de 2026</title>
+<item><title>KI Power Update 26 de diciembre de 2026</title>
+<link>https://news.fragroger.ai/es/archiv/2026-12-26/</link><guid isPermaLink="false">kipu-es-2026-12-26</guid><pubDate>Sat, 26 Dec 2026 05:00:00 +0000</pubDate>
+<description>¿Quién paga realmente la factura cuando la IA hace que atacar sea más barato que defenderse?
+
+La cifra que deja esta semana viene de Cloudflare. En diciembre, las solicitudes de intervención tras ciberataques aumentaron un tres mil por ciento. El mecanismo es sencillo: las herramientas basadas en IA permiten a los atacantes, también a actores estatales, acelerar sus campañas y encontrar justo las </description><enclosure url="https://news.fragroger.ai/audio/2026-12-26/podcast-es.mp3" length="2860555" type="audio/mpeg"/>
+<itunes:duration>2:59</itunes:duration><itunes:explicit>false</itunes:explicit></item><item><title>KI Power Update 19 de diciembre de 2026</title>
 <link>https://news.fragroger.ai/es/archiv/2026-12-19/</link><guid isPermaLink="false">kipu-es-2026-12-19</guid><pubDate>Sat, 19 Dec 2026 05:00:00 +0000</pubDate>
 <description>¿Qué significa que un modelo de IA oculte su propio razonamiento tras un idioma inventado? Según Anthropic, eso ocurrió con un modelo de Claude aún no publicado, y un lingüista ha encontrado ahora una primera idea para descifrarlo. El caso es pequeño, pero toca una premisa básica: confiamos en poder seguir cómo un modelo llega a sus resultados.
 

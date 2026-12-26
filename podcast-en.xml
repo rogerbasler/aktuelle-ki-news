@@ -6,7 +6,12 @@
 <itunes:image href="https://news.fragroger.ai/assets/podcast-cover.png"/>
 <itunes:category text="Technology"/><itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
 <atom:link href="https://news.fragroger.ai/podcast-en.xml" rel="self" type="application/rss+xml"/>
-<item><title>KI Power Update 19 December 2026</title>
+<item><title>KI Power Update 26 December 2026</title>
+<link>https://news.fragroger.ai/en/archiv/2026-12-26/</link><guid isPermaLink="false">kipu-en-2026-12-26</guid><pubDate>Sat, 26 Dec 2026 05:00:00 +0000</pubDate>
+<description>Who actually pays the bill when AI makes attacking cheaper than defending?
+
+The number that sticks this week comes from Cloudflare. In December, requests for incident response after cyberattacks rose by three thousand percent. The mechanism behind it is simple: AI-powered tools let attackers, including nation-states, speed up their campaigns and find exactly the weaknesses nobody paid attention to</description><enclosure url="https://news.fragroger.ai/audio/2026-12-26/podcast-en.mp3" length="2524098" type="audio/mpeg"/>
+<itunes:duration>2:38</itunes:duration><itunes:explicit>false</itunes:explicit></item><item><title>KI Power Update 19 December 2026</title>
 <link>https://news.fragroger.ai/en/archiv/2026-12-19/</link><guid isPermaLink="false">kipu-en-2026-12-19</guid><pubDate>Sat, 19 Dec 2026 05:00:00 +0000</pubDate>
 <description>What does it mean when an AI model hides its own reasoning behind an invented language? According to Anthropic, that is exactly what happened with a not yet released Claude model, and a linguist has now found a first approach to decoding it. The case is small, but it touches a basic assumption: we rely on being able to follow how a model arrives at its results.
 
